@@ -1,327 +1,328 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<com.ibm.rules.studio.model.decisionmodel:DecisionModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:com.ibm.rules.studio.model.decisionmodel="http://com.ibm.rules.studio/model/decisionmodel.ecore">
-  <name>decisionModel</name>
-  <uuid>d2ef9dc7-fb1f-40c8-8559-5bd7a9fb7440</uuid>
-  <locale>en_US</locale>
-  <definition><definitions xmlns="http://www.omg.org/spec/DMN/20180521/MODEL/" id="decisions" name="diagram" namespace="">
-    <extensionElements>
-        <locale xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" id="en_US"/>
-    </extensionElements>
-    <inputData id="node_0" name="Verification of Benefits Response">
-        <extensionElements>
-            <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-            </initialization>
-        </extensionElements>
-        <variable id="node_0_ii" name="Verification of Benefits Response" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse[]"/>
-    </inputData>
-    <decision id="node_1" name="BCBSA Payer Type">
-        <description>What is the type of Blue Cross Blue Shield Association is this payer?</description>
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType" collection="true" name="BCBSA Payer Type"/>
-                <rule defaultRule="false" href="node_1/initialize.drl" kind="BusinessRule" name="initialize"/>
-                <rule defaultRule="false" href="node_1/BCSA%20Payer%20Type.dmt" kind="DecisionTable" name="BCSA Payer Type"/>
-                <rule defaultRule="false" href="node_1/drop.drl" kind="BusinessRule" name="drop"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_1_ii" name="BCBSA Payer Type" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-    </decision>
-    <decision id="node_2" name="Policy Type Group">
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
-                <rule defaultRule="false" href="node_2/initialize.drl" kind="BusinessRule" name="initialize"/>
-                <rule defaultRule="false" href="node_2/Policy%20Type%20Group.dmt" kind="DecisionTable" name="Policy Type Group"/>
-                <rule defaultRule="false" href="node_2/drop.drl" kind="BusinessRule" name="drop"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_2_ii" name="Policy Type Group" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-    </decision>
-    <decision id="node_3" name="BCBS Mcaid State Specific Network Selection">
-        <description>What is the network ID for this state specific BCBS Medicaid payer?</description>
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType" collection="true" name="BCBSA Payer Type"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMcaidStateSpecificNetworkSelectionOutput" collection="true" name="BCBS Mcaid State Specific Network Selection"/>
-                <rule defaultRule="false" href="node_3/Initialize.drl" kind="BusinessRule" name="Initialize"/>
-                <rule defaultRule="false" href="node_3/BCBS%20Mcaid%20State%20Specific%20Network%20Selection.dmt" kind="DecisionTable" name="BCBS Mcaid State Specific Network Selection"/>
-                <rule defaultRule="false" href="node_3/Drop.drl" kind="BusinessRule" name="Drop"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_3_ii" name="BCBS Mcaid State Specific Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMcaidStateSpecificNetworkSelectionOutput[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_1"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_2"/>
-        </informationRequirement>
-    </decision>
-    <decision id="node_4" name="BCBS MCare Advantage State Specific Network Selection">
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType" collection="true" name="BCBSA Payer Type"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput" collection="true" name="BCBS MCare Advantage State Specific Network Selection"/>
-                <rule defaultRule="false" href="node_4/Initialize.drl" kind="BusinessRule" name="Initialize"/>
-                <rule defaultRule="false" href="node_4/BCBS%20MCare%20Advantage%20State%20Specific%20Network%20Selection.dmt" kind="DecisionTable" name="BCBS MCare Advantage State Specific Network Selection"/>
-                <rule defaultRule="false" href="node_4/Drop.drl" kind="BusinessRule" name="Drop"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_4_ii" name="BCBS MCare Advantage State Specific Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_1"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_2"/>
-        </informationRequirement>
-    </decision>
-    <decision id="node_5" name="Missouri BCBS Network Selection">
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode" collection="true" name="Zip Code"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.MissouriBCBSNetworkSelectionOutput" collection="true" name="Missouri BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_5/Initialize.drl" kind="BusinessRule" name="Initialize"/>
-                <rule defaultRule="false" href="node_5/Missouri%20BCBS%20Network%20Selection.dmt" kind="DecisionTable" name="Missouri BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_5/Drop.drl" kind="BusinessRule" name="Drop"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_5_ii" name="Missouri BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.MissouriBCBSNetworkSelectionOutput[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_6"/>
-        </informationRequirement>
-    </decision>
-    <inputData id="node_6" name="Zip Code">
-        <extensionElements>
-            <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode" collection="true" name="Zip Code"/>
-            </initialization>
-        </extensionElements>
-        <variable id="node_6_ii" name="Zip Code" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode[]"/>
-    </inputData>
-    <decision id="node_7" name="BC or BS State Specific Network Selection">
-        <description>What is the network ID for this state specific BC or BS payer?</description>
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType" collection="true" name="BCBSA Payer Type"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput" collection="true" name="BC or BS State Specific Network Selection"/>
-                <rule defaultRule="false" href="node_7/Initiaize.drl" kind="BusinessRule" name="Initiaize"/>
-                <rule defaultRule="false" href="node_7/BC%20or%20BS%20State%20Specific%20Network%20Selection.dmt" kind="DecisionTable" name="BC or BS State Specific Network Selection"/>
-                <rule defaultRule="false" href="node_7/Drop.drl" kind="BusinessRule" name="Drop"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_7_ii" name="BC or BS State Specific Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_1"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_2"/>
-        </informationRequirement>
-    </decision>
-    <decision id="node_8" name="Kansas BCBS Network Selection">
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode" collection="true" name="Zip Code"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.KansasBCBSNetworkSelectionOutput" collection="true" name="Kansas BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_8/Initialization.drl" kind="BusinessRule" name="Initialization"/>
-                <rule defaultRule="false" href="node_8/%20Kansas%20BCBS%20Network%20Selection.dmt" kind="DecisionTable" name=" Kansas BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_8/Drop.drl" kind="BusinessRule" name="Drop"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_8_ii" name="Kansas BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.KansasBCBSNetworkSelectionOutput[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_2"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_6"/>
-        </informationRequirement>
-    </decision>
-    <decision id="node_9" name="New York BCBS Network Selection">
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode" collection="true" name="Zip Code"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.NewYorkBCBSNetworkSelectionOutput" collection="true" name="New York BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_9/Initialization.drl" kind="BusinessRule" name="Initialization"/>
-                <rule defaultRule="false" href="node_9/New%20York%20BCBS%20Network%20Selection.dmt" kind="DecisionTable" name="New York BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_9/Drop.drl" kind="BusinessRule" name="Drop"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_9_ii" name="New York BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.NewYorkBCBSNetworkSelectionOutput[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_2"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_6"/>
-        </informationRequirement>
-    </decision>
-    <decision id="node_10" name="Pennsylvania BCBS Network Selection">
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode" collection="true" name="Zip Code"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PennsylvaniaBCBSNetworkSelectionOutput" collection="true" name="Pennsylvania BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_10/Initialization.drl" kind="BusinessRule" name="Initialization"/>
-                <rule defaultRule="false" href="node_10/Pennsylvania%20BCBS%20Network%20Selection.dmt" kind="DecisionTable" name="Pennsylvania BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_10/Drop.drl" kind="BusinessRule" name="Drop"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_10_ii" name="Pennsylvania BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PennsylvaniaBCBSNetworkSelectionOutput[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_2"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_6"/>
-        </informationRequirement>
-    </decision>
-    <decision id="node_11" name="Washington BCBS Network Selection">
-        <description>What is the network ID for this Washington BCBS payer?</description>
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode" collection="true" name="Zip Code"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.WashingtonBCBSNetworkSelectionOutput" collection="true" name="Washington BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_11/Initialization.drl" kind="BusinessRule" name="Initialization"/>
-                <rule defaultRule="false" href="node_11/Washington%20BCBS%20Network%20Selection.dmt" kind="DecisionTable" name="Washington BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_11/Drop.drl" kind="BusinessRule" name="Drop"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_11_ii" name="Washington BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.WashingtonBCBSNetworkSelectionOutput[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_2"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_6"/>
-        </informationRequirement>
-    </decision>
-    <decision id="node_12" name="BCBS Override Network ID">
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSOverrideNetworkIDOutput" collection="true" name="BCBS Override Network ID"/>
-                <rule defaultRule="false" href="node_12/Initialization.drl" kind="BusinessRule" name="Initialization"/>
-                <rule defaultRule="false" href="node_12/BCBS%20Override%20Network%20ID.dmt" kind="DecisionTable" name="BCBS Override Network ID"/>
-                <rule defaultRule="false" href="node_12/Drop.drl" kind="BusinessRule" name="Drop"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_12_ii" name="BCBS Override Network ID" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSOverrideNetworkIDOutput[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-    </decision>
-    <decision id="node_13" name="State Specific BCBS Network Selection">
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType" collection="true" name="BCBSA Payer Type"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMcaidStateSpecificNetworkSelectionOutput" collection="true" name="BCBS Mcaid State Specific Network Selection"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput" collection="true" name="BCBS MCare Advantage State Specific Network Selection"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.MissouriBCBSNetworkSelectionOutput" collection="true" name="Missouri BCBS Network Selection"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput" collection="true" name="BC or BS State Specific Network Selection"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.KansasBCBSNetworkSelectionOutput" collection="true" name="Kansas BCBS Network Selection"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.NewYorkBCBSNetworkSelectionOutput" collection="true" name="New York BCBS Network Selection"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.StateSpecificBCBSNetworkSelectionOutput" collection="true" name="State Specific BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_13/Initialization.drl" kind="BusinessRule" name="Initialization"/>
-                <rule defaultRule="false" href="node_13/State%20Specific%20BCBS%20Network%20Selection.dmt" kind="DecisionTable" name="State Specific BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_13/Drop.drl" kind="BusinessRule" name="Drop"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_13_ii" name="State Specific BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.StateSpecificBCBSNetworkSelectionOutput[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_1"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_2"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_3"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_4"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_5"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_7"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_8"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_9"/>
-        </informationRequirement>
-    </decision>
-    <decision id="node_14" name="BCBS Network Selection">
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.StateSpecificBCBSNetworkSelectionOutput" collection="true" name="State Specific BCBS Network Selection"/>
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSOverrideNetworkIDOutput" collection="true" name="BCBS Override Network ID"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSNetworkSelectionOutput" collection="true" name="BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_14/Initialization.drl" kind="BusinessRule" name="Initialization"/>
-                <rule defaultRule="false" href="node_14/BCBS%20Network%20Selection.dmt" kind="DecisionTable" name="BCBS Network Selection"/>
-                <rule defaultRule="false" href="node_14/Drop.drl" kind="BusinessRule" name="Drop"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_14_ii" name="BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSNetworkSelectionOutput[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_13"/>
-        </informationRequirement>
-        <informationRequirement>
-            <requiredInput href="#node_12"/>
-        </informationRequirement>
-    </decision>
-</definitions>
-</definition>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<com.ibm.rules.studio.model.decisionmodel:DecisionModel xmlns:com.ibm.rules.studio.model.decisionmodel="http://com.ibm.rules.studio/model/decisionmodel.ecore" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0">
+    <name>decisionModel</name>
+    <uuid>d2ef9dc7-fb1f-40c8-8559-5bd7a9fb7440</uuid>
+    <locale>en_US</locale>
+    <definition>
+        <definitions id="decisions" name="diagram" namespace="" xmlns="http://www.omg.org/spec/DMN/20180521/MODEL/">
+            <extensionElements>
+                <locale id="en_US" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd"/>
+            </extensionElements>
+            <inputData id="node_0" name="Verification of Benefits Response">
+                <extensionElements>
+                    <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                    </initialization>
+                </extensionElements>
+                <variable id="node_0_ii" name="Verification of Benefits Response" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse[]"/>
+            </inputData>
+            <decision id="node_1" name="BCBSA Payer Type">
+                <description>What is the type of Blue Cross Blue Shield Association is this payer?</description>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType" collection="true" name="BCBSA Payer Type"/>
+                        <rule defaultRule="false" href="node_1/initialize.drl" kind="BusinessRule" name="initialize"/>
+                        <rule defaultRule="false" href="node_1/BCSA%20Payer%20Type.dmt" kind="DecisionTable" name="BCSA Payer Type"/>
+                        <rule defaultRule="false" href="node_1/drop.drl" kind="BusinessRule" name="drop"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_1_ii" name="BCBSA Payer Type" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_2" name="Policy Type Group">
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
+                        <rule defaultRule="false" href="node_2/initialize.drl" kind="BusinessRule" name="initialize"/>
+                        <rule defaultRule="false" href="node_2/Policy%20Type%20Group.dmt" kind="DecisionTable" name="Policy Type Group"/>
+                        <rule defaultRule="false" href="node_2/drop.drl" kind="BusinessRule" name="drop"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_2_ii" name="Policy Type Group" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_3" name="BCBS Mcaid State Specific Network Selection">
+                <description>What is the network ID for this state specific BCBS Medicaid payer?</description>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType" collection="true" name="BCBSA Payer Type"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMcaidStateSpecificNetworkSelectionOutput" collection="true" name="BCBS Mcaid State Specific Network Selection"/>
+                        <rule defaultRule="false" href="node_3/Initialize.drl" kind="BusinessRule" name="Initialize"/>
+                        <rule defaultRule="false" href="node_3/BCBS%20Mcaid%20State%20Specific%20Network%20Selection.dmt" kind="DecisionTable" name="BCBS Mcaid State Specific Network Selection"/>
+                        <rule defaultRule="false" href="node_3/Drop.drl" kind="BusinessRule" name="Drop"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_3_ii" name="BCBS Mcaid State Specific Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMcaidStateSpecificNetworkSelectionOutput[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_1"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_2"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_4" name="BCBS MCare Advantage State Specific Network Selection">
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType" collection="true" name="BCBSA Payer Type"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput" collection="true" name="BCBS MCare Advantage State Specific Network Selection"/>
+                        <rule defaultRule="false" href="node_4/Initialize.drl" kind="BusinessRule" name="Initialize"/>
+                        <rule defaultRule="false" href="node_4/BCBS%20MCare%20Advantage%20State%20Specific%20Network%20Selection.dmt" kind="DecisionTable" name="BCBS MCare Advantage State Specific Network Selection"/>
+                        <rule defaultRule="false" href="node_4/Drop.drl" kind="BusinessRule" name="Drop"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_4_ii" name="BCBS MCare Advantage State Specific Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_1"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_2"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_5" name="Missouri BCBS Network Selection">
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode" collection="true" name="Zip Code"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.MissouriBCBSNetworkSelectionOutput" collection="true" name="Missouri BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_5/Initialize.drl" kind="BusinessRule" name="Initialize"/>
+                        <rule defaultRule="false" href="node_5/Missouri%20BCBS%20Network%20Selection.dmt" kind="DecisionTable" name="Missouri BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_5/Drop.drl" kind="BusinessRule" name="Drop"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_5_ii" name="Missouri BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.MissouriBCBSNetworkSelectionOutput[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_6"/>
+                </informationRequirement>
+            </decision>
+            <inputData id="node_6" name="Zip Code">
+                <extensionElements>
+                    <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode" collection="true" name="Zip Code"/>
+                    </initialization>
+                </extensionElements>
+                <variable id="node_6_ii" name="Zip Code" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode[]"/>
+            </inputData>
+            <decision id="node_7" name="BC or BS State Specific Network Selection">
+                <description>What is the network ID for this state specific BC or BS payer?</description>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType" collection="true" name="BCBSA Payer Type"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput" collection="true" name="BC or BS State Specific Network Selection"/>
+                        <rule defaultRule="false" href="node_7/Initiaize.drl" kind="BusinessRule" name="Initiaize"/>
+                        <rule defaultRule="false" href="node_7/BC%20or%20BS%20State%20Specific%20Network%20Selection.dmt" kind="DecisionTable" name="BC or BS State Specific Network Selection"/>
+                        <rule defaultRule="false" href="node_7/Drop.drl" kind="BusinessRule" name="Drop"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_7_ii" name="BC or BS State Specific Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_1"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_2"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_8" name="Kansas BCBS Network Selection">
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode" collection="true" name="Zip Code"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.KansasBCBSNetworkSelectionOutput" collection="true" name="Kansas BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_8/Initialization.drl" kind="BusinessRule" name="Initialization"/>
+                        <rule defaultRule="false" href="node_8/%20Kansas%20BCBS%20Network%20Selection.dmt" kind="DecisionTable" name=" Kansas BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_8/Drop.drl" kind="BusinessRule" name="Drop"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_8_ii" name="Kansas BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.KansasBCBSNetworkSelectionOutput[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_2"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_6"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_9" name="New York BCBS Network Selection">
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode" collection="true" name="Zip Code"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.NewYorkBCBSNetworkSelectionOutput" collection="true" name="New York BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_9/Initialization.drl" kind="BusinessRule" name="Initialization"/>
+                        <rule defaultRule="false" href="node_9/New%20York%20BCBS%20Network%20Selection.dmt" kind="DecisionTable" name="New York BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_9/Drop.drl" kind="BusinessRule" name="Drop"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_9_ii" name="New York BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.NewYorkBCBSNetworkSelectionOutput[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_2"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_6"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_10" name="Pennsylvania BCBS Network Selection">
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode" collection="true" name="Zip Code"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PennsylvaniaBCBSNetworkSelectionOutput" collection="true" name="Pennsylvania BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_10/Initialization.drl" kind="BusinessRule" name="Initialization"/>
+                        <rule defaultRule="false" href="node_10/Pennsylvania%20BCBS%20Network%20Selection.dmt" kind="DecisionTable" name="Pennsylvania BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_10/Drop.drl" kind="BusinessRule" name="Drop"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_10_ii" name="Pennsylvania BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PennsylvaniaBCBSNetworkSelectionOutput[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_2"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_6"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_11" name="Washington BCBS Network Selection">
+                <description>What is the network ID for this Washington BCBS payer?</description>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode" collection="true" name="Zip Code"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.WashingtonBCBSNetworkSelectionOutput" collection="true" name="Washington BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_11/Initialization.drl" kind="BusinessRule" name="Initialization"/>
+                        <rule defaultRule="false" href="node_11/Washington%20BCBS%20Network%20Selection.dmt" kind="DecisionTable" name="Washington BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_11/Drop.drl" kind="BusinessRule" name="Drop"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_11_ii" name="Washington BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.WashingtonBCBSNetworkSelectionOutput[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_2"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_6"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_12" name="BCBS Override Network ID">
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSOverrideNetworkIDOutput" collection="true" name="BCBS Override Network ID"/>
+                        <rule defaultRule="false" href="node_12/Initialization.drl" kind="BusinessRule" name="Initialization"/>
+                        <rule defaultRule="false" href="node_12/BCBS%20Override%20Network%20ID.dmt" kind="DecisionTable" name="BCBS Override Network ID"/>
+                        <rule defaultRule="false" href="node_12/Drop.drl" kind="BusinessRule" name="Drop"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_12_ii" name="BCBS Override Network ID" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSOverrideNetworkIDOutput[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_13" name="State Specific BCBS Network Selection">
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType" collection="true" name="BCBSA Payer Type"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMcaidStateSpecificNetworkSelectionOutput" collection="true" name="BCBS Mcaid State Specific Network Selection"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput" collection="true" name="BCBS MCare Advantage State Specific Network Selection"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.MissouriBCBSNetworkSelectionOutput" collection="true" name="Missouri BCBS Network Selection"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput" collection="true" name="BC or BS State Specific Network Selection"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.KansasBCBSNetworkSelectionOutput" collection="true" name="Kansas BCBS Network Selection"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.NewYorkBCBSNetworkSelectionOutput" collection="true" name="New York BCBS Network Selection"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.StateSpecificBCBSNetworkSelectionOutput" collection="true" name="State Specific BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_13/Initialization.drl" kind="BusinessRule" name="Initialization"/>
+                        <rule defaultRule="false" href="node_13/State%20Specific%20BCBS%20Network%20Selection.dmt" kind="DecisionTable" name="State Specific BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_13/Drop.drl" kind="BusinessRule" name="Drop"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_13_ii" name="State Specific BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.StateSpecificBCBSNetworkSelectionOutput[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_1"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_2"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_3"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_4"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_5"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_7"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_8"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_9"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_14" name="BCBS Network Selection">
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.StateSpecificBCBSNetworkSelectionOutput" collection="true" name="State Specific BCBS Network Selection"/>
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSOverrideNetworkIDOutput" collection="true" name="BCBS Override Network ID"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSNetworkSelectionOutput" collection="true" name="BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_14/Initialization.drl" kind="BusinessRule" name="Initialization"/>
+                        <rule defaultRule="false" href="node_14/BCBS%20Network%20Selection.dmt" kind="DecisionTable" name="BCBS Network Selection"/>
+                        <rule defaultRule="false" href="node_14/Drop.drl" kind="BusinessRule" name="Drop"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_14_ii" name="BCBS Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSNetworkSelectionOutput[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_13"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_12"/>
+                </informationRequirement>
+            </decision>
+        </definitions>
+    </definition>
 </com.ibm.rules.studio.model.decisionmodel:DecisionModel>
