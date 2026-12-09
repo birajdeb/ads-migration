@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.dt:DecisionTable xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.dt="http://ilog.rules.studio/model/dt.ecore">
+  <name>Missouri BCBS Network Selection</name>
+  <uuid>ad615f72-8faa-4dec-b39b-12a01d9e1830</uuid>
+  <locale>en_US</locale>
+  <definition><DT xmlns="http://schemas.ilog.com/Rules/7.0/DecisionTable" Version="7.0">
+    <Body>
+        <Properties>
+            <Property Name="UI.MediaType"><![CDATA[Web]]></Property>
+            <Property Name="UI.RenderBoolean" Type="xs:boolean"><![CDATA[true]]></Property>
+        </Properties>
+        <Preconditions>
+            <Text><![CDATA[definitions 
+set 'a verification of Benefits Response' to a Verification of Benefits Response in 'Verification of Benefits Response';
+set 'a Zip Code' to a Zip Code in 'Zip Code';
+
+ if the Patient State of 'a verification of Benefits Response' is the State of 'a Zip Code'  and 
+ the Policy Number of 'a verification of Benefits Response' is not one of the Policy Numbers of decision ]]></Text>
+        </Preconditions>
+        <Structure>
+            <ConditionDefinitions>
+                <ConditionDefinition Id="C0">
+                    <Properties>
+                        <Property Name="Check.Overlap" Type="xs:boolean"><![CDATA[false]]></Property>
+                        <Property Name="Check.Gap" Type="xs:boolean"><![CDATA[false]]></Property>
+                    </Properties>
+                    <ExpressionDefinition>
+                        <Text><![CDATA[the State of 'a Zip Code' is <a string> ]]></Text>
+                    </ExpressionDefinition>
+                </ConditionDefinition>
+                <ConditionDefinition Id="C1">
+                    <ExpressionDefinition>
+                        <Text><![CDATA[the County Name of 'a Zip Code' is <a string>]]></Text>
+                    </ExpressionDefinition>
+                </ConditionDefinition>
+            </ConditionDefinitions>
+            <ActionDefinitions>
+                <ActionDefinition Id="A0">
+                    <ExpressionDefinition>
+                        <Text><![CDATA[add a new Missouri BCBS Network Selection Output where
+	the Policy Number is the Policy Number of 'a verification of Benefits Response' , 
+	the Missouri BCBS Network Selection is <Missouri BCBS Network Selection> to decision]]></Text>
+                    </ExpressionDefinition>
+                </ActionDefinition>
+            </ActionDefinitions>
+        </Structure>
+        <Contents>
+            <Partition DefId="C0">
+                <Condition>
+                    <Expression>
+                        <Param><![CDATA["MS"]]></Param>
+                    </Expression>
+                    <Partition DefId="C1">
+                        <Condition>
+                            <Expression>
+                                <Text><![CDATA[<an object> is one of <objects>]]></Text>
+                                <Param><![CDATA[{ "Andrew County" , "Atchison County" , "Bates County" , "Benton County" , "Buchanan County" , "Caldwell County" , "Carroll County" , "Cass County" , "Clay County" , "Clinton County" , "Daviess County" , "Dekalb County" , "Gentry County" , "Grundy County" , "Harrison County" , "Henry County" , "Holt County" , "Jackson County" , "ohnson County" , "Lafayette County" , "Livingston County" , "Mercer County" , "Nodaway County" , "Pettis County" , "Platte County" , "Ray County" , "Saline County" , "St Clair County" , "Vernon County" , "Worth County" }]]></Param>
+                            </Expression>
+                            <ActionSet>
+                                <Action DefId="A0">
+                                    <Expression>
+                                        <Param><![CDATA["N00139"]]></Param>
+                                    </Expression>
+                                </Action>
+                            </ActionSet>
+                        </Condition>
+                    </Partition>
+                </Condition>
+                <Condition>
+                    <Expression>
+                        <Param><![CDATA["MS"]]></Param>
+                    </Expression>
+                    <Partition DefId="C1">
+                        <Condition>
+                            <Expression>
+                                <Text><![CDATA[<an object> is one of <objects>]]></Text>
+                                <Param><![CDATA[{ "Adair County" , "Audrain County" , "Barry County" , "Barton County" , "Bollinger County" , "Boone County" , "Butler County" , "Callaway County" , "Camden County" , "Cape Girardeau County" , "Carter County" , "Cedar County" , "Chariton County" , "Christian County" , "Clark County" , "Cole County" , "Cooper County" , "Crawford County" , "Dade County" , "Dallas County" , "Dent County" , "Douglas County" , "Dunklin County" , "Franklin County, Gasconade County", "Greene County", "Hickory County", "Howard County", "Howell County", "Iron County", "Jasper County", "Jefferson County", "Knox County", "Laclede County", "Lawrence County", "Lewis County, Lincoln County", "Linn County", "Macon County", "Madison County", "Maries County", "Marion County", "McDonald County", "Miller County", "Mississippi County", "Moniteau County", "Monroe County", "Montgomery County", "Morgan County", "New Madrid County", "Newton County", "Oregon County", "Osage County", "Ozark County", "Pemiscot County", "Perry County", "Phelps County", "Pike County", "Polk County", "Pulaski County", "Putnam County", "Ralls County", "Randolph County", "Reynolds County", "Ripley County", "Schuyler County", "Scotland County", "Scott County", "Shannon County", "Shelby County", "St Charles County", "St Francois County", "St Louis City", "St Louis County", "Ste Genevieve County", "Stoddard County", "Stone County", "Sullivan County", "Taney County", "Texas County", "Warren County", "Washington County", "Wayne County", "Webster County", "Wright County" }]]></Param>
+                            </Expression>
+                            <ActionSet>
+                                <Action DefId="A0">
+                                    <Expression>
+                                        <Param><![CDATA["N00554"]]></Param>
+                                    </Expression>
+                                </Action>
+                            </ActionSet>
+                        </Condition>
+                    </Partition>
+                </Condition>
+            </Partition>
+        </Contents>
+    </Body>
+    <Resources DefaultLocale="en_US">
+        <ResourceSet Locale="en_US">
+            <Data Name="Definitions(C0)#HeaderText"><![CDATA[Zip Code. State]]></Data>
+            <Data Name="Definitions(C1)#HeaderText"><![CDATA[Zip Code.County Name]]></Data>
+            <Data Name="Definitions(A0)#HeaderText"><![CDATA[Missouri BCBS Network Selection]]></Data>
+        </ResourceSet>
+    </Resources>
+</DT>
+</definition>
+</ilog.rules.studio.model.dt:DecisionTable>

@@ -1,0 +1,1 @@
+{"operationId":"611c3a4b-32e0-40ee-9cc4-4a3b9a05193c","body":{"verificationOfBenefitsResponse":[{"GroupName":"","GroupNumber":"","IPAName":"","IPARisk":true,"PatientState":"WA","Payer":"","PayerName":"","PlanName":"","PlanType":"Essential","PolicyNumber":"","PolicyType":"commercial","Status":""}],"zipCode":[{"CountyName":"Adams County","State":"WA","ZipCode":"001"}]}}

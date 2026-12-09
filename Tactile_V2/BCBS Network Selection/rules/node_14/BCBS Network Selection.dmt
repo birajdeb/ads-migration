@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.dt:DecisionTable xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.dt="http://ilog.rules.studio/model/dt.ecore">
+  <name>BCBS Network Selection</name>
+  <uuid>87e51792-4538-42f2-acfa-8c9af189775b</uuid>
+  <locale>en_US</locale>
+  <definition><DT xmlns="http://schemas.ilog.com/Rules/7.0/DecisionTable" Version="7.0">
+    <Body>
+        <Properties>
+            <Property Name="UI.MediaType"><![CDATA[Web]]></Property>
+            <Property Name="UI.RenderBoolean" Type="xs:boolean"><![CDATA[true]]></Property>
+        </Properties>
+        <Preconditions>
+            <Text><![CDATA[definitions
+set 'a verifications of Benefits Response' to a Verification of Benefits Response in 'Verification of Benefits Response';
+set 'a BCBS Override Network ID' to a BCBS Override Network ID Output  in 'BCBS Override Network ID' where the Policy Number of this BCBS Override Network ID Output is the Policy Number of 'a verifications of Benefits Response' ;
+set 'a State Specific BCBS Network Selection' to a State Specific BCBS Network Selection Output in 'State Specific BCBS Network Selection' where the Policy Number of this State Specific BCBS Network Selection Output is the Policy Number of 'a verifications of Benefits Response' ;
+
+if the Policy Number of 'a BCBS Override Network ID' is not one of the Policy Numbers of decision ]]></Text>
+        </Preconditions>
+        <Structure>
+            <ConditionDefinitions>
+                <ConditionDefinition Id="C1">
+                    <ExpressionDefinition>
+                        <Text><![CDATA[the BCBS Override Network ID of 'a BCBS Override Network ID' is <a string> ]]></Text>
+                    </ExpressionDefinition>
+                </ConditionDefinition>
+                <ConditionDefinition Id="C2">
+                    <ExpressionDefinition>
+                        <Text><![CDATA[the State Specific BCBS Network Selection of 'a State Specific BCBS Network Selection' is <a string> ]]></Text>
+                    </ExpressionDefinition>
+                </ConditionDefinition>
+            </ConditionDefinitions>
+            <ActionDefinitions>
+                <ActionDefinition Id="A0">
+                    <ExpressionDefinition>
+                        <Text><![CDATA[add a new BCBS Network Selection Output where
+	the BCBS Network Selection is <BCBS Network Selection> , 
+	the Policy Number is the Policy Number of 'a BCBS Override Network ID' to decision]]></Text>
+                    </ExpressionDefinition>
+                </ActionDefinition>
+            </ActionDefinitions>
+        </Structure>
+        <Contents>
+            <Partition DefId="C1">
+                <Condition>
+                    <Expression>
+                        <Text><![CDATA[<an object> is not null]]></Text>
+                    </Expression>
+                    <ActionSet>
+                        <Action DefId="A0">
+                            <Expression>
+                                <Param><![CDATA["BCBS Override Network IDBCBS Override Network ID"]]></Param>
+                            </Expression>
+                        </Action>
+                    </ActionSet>
+                </Condition>
+                <Condition>
+                    <Expression>
+                        <Text><![CDATA[<an object> is null]]></Text>
+                    </Expression>
+                    <Partition DefId="C2">
+                        <Condition>
+                            <Expression>
+                                <Text><![CDATA[<an object> is not null]]></Text>
+                            </Expression>
+                            <ActionSet>
+                                <Action DefId="A0">
+                                    <Expression>
+                                        <Param><![CDATA["State Specific BCBS Network Selection"]]></Param>
+                                    </Expression>
+                                </Action>
+                            </ActionSet>
+                        </Condition>
+                    </Partition>
+                </Condition>
+                <Condition>
+                    <Expression>
+                        <Text><![CDATA[<an object> is null]]></Text>
+                    </Expression>
+                    <Partition DefId="C2">
+                        <Condition>
+                            <Expression>
+                                <Text><![CDATA[<an object> is null]]></Text>
+                            </Expression>
+                            <ActionSet>
+                                <Action DefId="A0">
+                                    <Expression>
+                                        <Param><![CDATA["UNKNOWN"]]></Param>
+                                    </Expression>
+                                </Action>
+                            </ActionSet>
+                        </Condition>
+                    </Partition>
+                </Condition>
+            </Partition>
+        </Contents>
+    </Body>
+    <Resources DefaultLocale="en_US">
+        <ResourceSet Locale="en_US">
+            <Data Name="Definitions(C1)#HeaderText"><![CDATA[BCBS Override Network ID]]></Data>
+            <Data Name="Definitions(C2)#HeaderText"><![CDATA[State Specific BCBS Network Selection]]></Data>
+            <Data Name="Definitions(A0)#HeaderText"><![CDATA[BCBS Network Selection]]></Data>
+        </ResourceSet>
+    </Resources>
+</DT>
+</definition>
+</ilog.rules.studio.model.dt:DecisionTable>

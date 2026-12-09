@@ -1,0 +1,11 @@
+{
+  "description" : "",
+  "groupId" : "birajdeb_bluepolaris.com.biraj_test.tactile_v2",
+  "locale" : "en_US",
+  "properties" : {
+    "refactoringEnabled" : false,
+    "indexingEnabled" : false,
+    "tags" : [ ]
+  },
+  "extraProperties" : { }
+}

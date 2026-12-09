@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.brl:ActionRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.brl="http://ilog.rules.studio/model/brl.ecore">
+  <name>Initialization</name>
+  <uuid>6f120ac2-f5c6-491f-bbea-30b7052c11ea</uuid>
+  <locale>en_US</locale>
+  <definition><![CDATA[add a new Washington BCBS Network Selection Output where
+		the Policy Number is "-"  to decision ;]]></definition>
+</ilog.rules.studio.model.brl:ActionRule>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.brl:ActionRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.brl="http://ilog.rules.studio/model/brl.ecore">
+  <name>Initialize</name>
+  <uuid>10f03292-7d39-444f-a936-48a1b217202c</uuid>
+  <locale>en_US</locale>
+  <definition><![CDATA[add a new BCBS MCare Advantage State Specific Network Selection Output where
+		the Policy Number  is "-" to decision ;]]></definition>
+</ilog.rules.studio.model.brl:ActionRule>

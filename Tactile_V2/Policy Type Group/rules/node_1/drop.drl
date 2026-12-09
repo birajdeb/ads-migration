@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.brl:ActionRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.brl="http://ilog.rules.studio/model/brl.ecore">
+  <name>drop</name>
+  <uuid>c84305a9-5a2d-4227-89e7-0eeb60c0b85c</uuid>
+  <locale>en_US</locale>
+  <definition><![CDATA[set decision to decision, where the Policy Number is not "-";]]></definition>
+</ilog.rules.studio.model.brl:ActionRule>

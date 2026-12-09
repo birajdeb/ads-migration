@@ -9,7 +9,6 @@
   </paths>
   <paths xsi:type="ilog.rules.studio.model.bom:BOMPath" pathID="BOM">
     <entries xsi:type="ilog.rules.studio.model.bom:DecisionLibraryBOMEntry" name="birajdeb_bluepolaris.com.biraj_test.copy_vlp_service:dataStructure#LATEST-SNAPSHOT" packageId="birajdeb_bluepolaris.com.biraj_test.copy_vlp_service:dataStructure" version="LATEST-SNAPSHOT"/>
-    <entries xsi:type="ilog.rules.studio.model.bom:DecisionLibraryBOMEntry" name="ads.samples:adsSampleLibrary#1.1.46" packageId="ads.samples:adsSampleLibrary" version="1.1.46"/>
     <entries xsi:type="ilog.rules.studio.model.bom:DecisionLibraryBOMEntry" name="birajdeb_bluepolaris.com.biraj_test.copy_vlp_service:agentNextBestQuestion#LATEST-SNAPSHOT" packageId="birajdeb_bluepolaris.com.biraj_test.copy_vlp_service:agentNextBestQuestion" version="LATEST-SNAPSHOT"/>
   </paths>
   <modelFolders xsi:type="ilog.rules.studio.model.base:BMDFolder">

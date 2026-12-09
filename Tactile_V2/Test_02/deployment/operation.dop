@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.ibm.rules.studio.model.decisionservice:Operation xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:com.ibm.rules.studio.model.decisionservice="http://com.ibm.rules.studio/model/decisionservice.ecore" rulesetName="operation" targetRuleProjectName="Test_02">
+  <name>Test_02</name>
+  <uuid>e97ff948-456b-46a6-b08a-6680c14f4390</uuid>
+  <decisionModel href="../rules/decisionModel.dmo#24df5d31-6410-48c3-9aba-257a830a383a"/>
+  <targetRuleProject href="../../Test_02#e82acc36-c4f0-499b-a39b-cefbd8d4766f"/>
+</com.ibm.rules.studio.model.decisionservice:Operation>

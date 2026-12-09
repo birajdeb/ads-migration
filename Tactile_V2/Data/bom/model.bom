@@ -1,0 +1,522 @@
+
+package syadav_bluepolaris.com.tactile_phase2.tactile_v2.data;
+
+
+class BCBSAPayerType
+        extends java.lang.Enum
+        property ads.typeId "5"
+        property com.fasterxml.jackson.annotation.JsonTypeName "BCBSAPayerType"
+        #de.generated
+{
+    domain {static BC, static BCBS, static BS, static notBCBSA}
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSAPayerType BC
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "BC";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSAPayerType BCBS
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "BCBS";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSAPayerType BS
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "BS";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSAPayerType notBCBSA
+                property ads.attributeId "4"
+                property com.fasterxml.jackson.annotation.JsonProperty "NotBCBSA";
+}
+
+class BCBSMCareAdvantageStateSpecificNetworkSelectionOutput
+        property ads.typeId "9"
+        property com.fasterxml.jackson.annotation.JsonTypeName "BCBSMCareAdvantageStateSpecificNetworkSelectionOutput"
+        #de.generated
+{
+    string BCBSMCareAdvantageStateSpecificNetworkSelection
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "BCBSMCareAdvantageStateSpecificNetworkSelection"
+                #update;
+    string policyNumber
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    BCBSMCareAdvantageStateSpecificNetworkSelectionOutput(string BCBSMCareAdvantageStateSpecificNetworkSelection, string policyNumber)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    BCBSMCareAdvantageStateSpecificNetworkSelectionOutput()
+                #dataio.default;
+}
+
+class BCBSMcaidStateSpecificNetworkSelectionOutput
+        property ads.typeId "8"
+        property com.fasterxml.jackson.annotation.JsonTypeName "BCBSMcaidStateSpecificNetworkSelectionOutput"
+        #de.generated
+{
+    string BCBSMcaidStateSpecificNetworkSelection
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "BCBSMcaidStateSpecificNetworkSelection"
+                #update;
+    string policyNumber
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    BCBSMcaidStateSpecificNetworkSelectionOutput(string BCBSMcaidStateSpecificNetworkSelection, string policyNumber)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    BCBSMcaidStateSpecificNetworkSelectionOutput()
+                #dataio.default;
+}
+
+class BCBSNetworkSelectionOutput
+        property ads.typeId "18"
+        property com.fasterxml.jackson.annotation.JsonTypeName "BCBSNetworkSelectionOutput"
+        #de.generated
+{
+    string BCBSNetworkSelection
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "BCBSNetworkSelection"
+                #update;
+    string policyNumber
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    BCBSNetworkSelectionOutput(string BCBSNetworkSelection, string policyNumber)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    BCBSNetworkSelectionOutput()
+                #dataio.default;
+}
+
+class BCBSOverrideNetworkIDOutput
+        property ads.typeId "16"
+        property com.fasterxml.jackson.annotation.JsonTypeName "BCBSOverrideNetworkIDOutput"
+        #de.generated
+{
+    string BCBSOverrideNetworkID
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "BCBSOverrideNetworkID"
+                #update;
+    string policyNumber
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    BCBSOverrideNetworkIDOutput(string BCBSOverrideNetworkID, string policyNumber)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    BCBSOverrideNetworkIDOutput()
+                #dataio.default;
+}
+
+class BCBSPayerType
+        property ads.typeId "6"
+        property com.fasterxml.jackson.annotation.JsonTypeName "BCBS Payer Type"
+        #de.generated
+{
+    syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSAPayerType BCBSAPayerType
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "BCBSAPayerType"
+                #update;
+    string policyNumber
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    BCBSPayerType(syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSAPayerType BCBSAPayerType, string policyNumber)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    BCBSPayerType()
+                #dataio.default;
+}
+
+class BCOrBSStateSpecificNetworkSelectionOutput
+        property ads.typeId "11"
+        property com.fasterxml.jackson.annotation.JsonTypeName "BCOrBSStateSpecificNetworkSelectionOutput"
+        #de.generated
+{
+    string BCOrBSStateSpecificNetworkSelection
+                property ads.attributeId "5"
+                property com.fasterxml.jackson.annotation.JsonProperty "BCOrBSStateSpecificNetworkSelection"
+                #update;
+    string policyNumber
+                property ads.attributeId "4"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    BCOrBSStateSpecificNetworkSelectionOutput(string BCOrBSStateSpecificNetworkSelection, string policyNumber)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    BCOrBSStateSpecificNetworkSelectionOutput()
+                #dataio.default;
+}
+
+class KansasBCBSNetworkSelectionOutput
+        property ads.typeId "12"
+        property com.fasterxml.jackson.annotation.JsonTypeName "KansasBCBSNetworkSelectionOutput"
+        #de.generated
+{
+    string kansasBCBSNetworkSelection
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "KansasBCBSNetworkSelection"
+                #update;
+    string policyNumber
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    KansasBCBSNetworkSelectionOutput(string kansasBCBSNetworkSelection, string policyNumber)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    KansasBCBSNetworkSelectionOutput()
+                #dataio.default;
+}
+
+class MissouriBCBSNetworkSelectionOutput
+        property ads.typeId "10"
+        property com.fasterxml.jackson.annotation.JsonTypeName "MissouriBCBSNetworkSelectionOutput"
+        #de.generated
+{
+    string missouriBCBSNetworkSelection
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "MissouriBCBSNetworkSelection"
+                #update;
+    string policyNumber
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    MissouriBCBSNetworkSelectionOutput(string missouriBCBSNetworkSelection, string policyNumber)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    MissouriBCBSNetworkSelectionOutput()
+                #dataio.default;
+}
+
+class NewYorkBCBSNetworkSelectionOutput
+        property ads.typeId "13"
+        property com.fasterxml.jackson.annotation.JsonTypeName "NewYorkBCBSNetworkSelectionOutput"
+        #de.generated
+{
+    string newYorkBCBSNetworkSelection
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "NewYorkBCBSNetworkSelection"
+                #update;
+    string policyNumber
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    NewYorkBCBSNetworkSelectionOutput(string newYorkBCBSNetworkSelection, string policyNumber)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    NewYorkBCBSNetworkSelectionOutput()
+                #dataio.default;
+}
+
+class PennsylvaniaBCBSNetworkSelectionOutput
+        property ads.typeId "14"
+        property com.fasterxml.jackson.annotation.JsonTypeName "PennsylvaniaBCBSNetworkSelectionOutput"
+        #de.generated
+{
+    string pennsylvaniaBCBSNetworkSelection
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "PennsylvaniaBCBSNetworkSelection"
+                #update;
+    string policyNumber
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    PennsylvaniaBCBSNetworkSelectionOutput(string pennsylvaniaBCBSNetworkSelection, string policyNumber)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    PennsylvaniaBCBSNetworkSelectionOutput()
+                #dataio.default;
+}
+
+class PlanType
+        extends java.lang.Enum
+        property ads.typeId "3"
+        property com.fasterxml.jackson.annotation.JsonTypeName "Plan Type"
+        #de.generated
+{
+    domain {static essential, static exchange, static medicaid, static medicare}
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PlanType essential
+                property ads.attributeId "4"
+                property com.fasterxml.jackson.annotation.JsonProperty "Essential";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PlanType exchange
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "Exchange";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PlanType medicaid
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "Medicaid";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PlanType medicare
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "Medicare";
+}
+
+class PolicyTypeGroup
+        extends java.lang.Enum
+        property ads.typeId "4"
+        property com.fasterxml.jackson.annotation.JsonTypeName "Policy Type Group"
+        #de.generated
+{
+    domain 
+    {
+        static BCBSDual,
+        static BCBSEPO,
+        static BCBSEssential,
+        static BCBSIndemnity,
+        static BCBSPPO,
+        static EPO,
+        static commercial,
+        static distributor,
+        static dual,
+        static exchange,
+        static homeAuto,
+        static indemnity,
+        static mcareAdv,
+        static medicaid,
+        static medicare,
+        static medicareCost,
+        static medicareSupplement,
+        static none,
+        static other,
+        static workComp
+    }
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup BCBSDual
+                property ads.attributeId "19"
+                property com.fasterxml.jackson.annotation.JsonProperty "BCBSDual";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup BCBSEPO
+                property ads.attributeId "21"
+                property com.fasterxml.jackson.annotation.JsonProperty "BCBSEPO";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup BCBSEssential
+                property ads.attributeId "17"
+                property com.fasterxml.jackson.annotation.JsonProperty "BCBSEssential";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup BCBSIndemnity
+                property ads.attributeId "20"
+                property com.fasterxml.jackson.annotation.JsonProperty "BCBSIndemnity";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup BCBSPPO
+                property ads.attributeId "18"
+                property com.fasterxml.jackson.annotation.JsonProperty "BCBSPPO";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup EPO
+                property ads.attributeId "4"
+                property com.fasterxml.jackson.annotation.JsonProperty "EPO";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup commercial
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "Commercial";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup distributor
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "Distributor";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup dual
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "Dual";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup exchange
+                property ads.attributeId "5"
+                property com.fasterxml.jackson.annotation.JsonProperty "Exchange";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup homeAuto
+                property ads.attributeId "6"
+                property com.fasterxml.jackson.annotation.JsonProperty "HomeAuto";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup indemnity
+                property ads.attributeId "7"
+                property com.fasterxml.jackson.annotation.JsonProperty "Indemnity";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup mcareAdv
+                property ads.attributeId "8"
+                property com.fasterxml.jackson.annotation.JsonProperty "McareAdv";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup medicaid
+                property ads.attributeId "14"
+                property com.fasterxml.jackson.annotation.JsonProperty "Medicaid";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup medicare
+                property ads.attributeId "15"
+                property com.fasterxml.jackson.annotation.JsonProperty "Medicare";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup medicareCost
+                property ads.attributeId "9"
+                property com.fasterxml.jackson.annotation.JsonProperty "MedicareCost";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup medicareSupplement
+                property ads.attributeId "10"
+                property com.fasterxml.jackson.annotation.JsonProperty "MedicareSupplement";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup none
+                property ads.attributeId "11"
+                property com.fasterxml.jackson.annotation.JsonProperty "None";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup other
+                property ads.attributeId "12"
+                property com.fasterxml.jackson.annotation.JsonProperty "Other";
+    static final readonly syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup workComp
+                property ads.attributeId "13"
+                property com.fasterxml.jackson.annotation.JsonProperty "WorkComp";
+}
+
+class PolicyTypeGroupOutput
+        property ads.typeId "7"
+        property com.fasterxml.jackson.annotation.JsonTypeName "PolicyTypeGroupOutput"
+        #de.generated
+{
+    string policyNumber
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup policyTypeGroup
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyTypeGroup"
+                #update;
+    PolicyTypeGroupOutput(string policyNumber, syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup policyTypeGroup)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    PolicyTypeGroupOutput()
+                #dataio.default;
+}
+
+class StateSpecificBCBSNetworkSelectionOutput
+        property ads.typeId "17"
+        property com.fasterxml.jackson.annotation.JsonTypeName "StateSpecificBCBSNetworkSelectionOutput"
+        #de.generated
+{
+    string policyNumber
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    string stateSpecificBCBSNetworkSelection
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "StateSpecificBCBSNetworkSelection"
+                #update;
+    StateSpecificBCBSNetworkSelectionOutput(string policyNumber, string stateSpecificBCBSNetworkSelection)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    StateSpecificBCBSNetworkSelectionOutput()
+                #dataio.default;
+}
+
+class VerificationOfBenefitsResponse
+        property ads.typeId "2"
+        property com.fasterxml.jackson.annotation.JsonTypeName "Verification Of Benefits Response"
+        #de.generated
+{
+    string IPAName
+                property ads.attributeId "12"
+                property com.fasterxml.jackson.annotation.JsonProperty "IPAName"
+                #update;
+    boolean IPARisk
+                property ads.attributeId "13"
+                property com.fasterxml.jackson.annotation.JsonProperty "IPARisk"
+                #update;
+    string groupName
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "GroupName"
+                #update;
+    string groupNumber
+                property ads.attributeId "7"
+                property com.fasterxml.jackson.annotation.JsonProperty "GroupNumber"
+                #update;
+    string patientState
+                property ads.attributeId "9"
+                property com.fasterxml.jackson.annotation.JsonProperty "PatientState"
+                #update;
+    string payer
+                property ads.attributeId "4"
+                property com.fasterxml.jackson.annotation.JsonProperty "Payer"
+                #update;
+    string payerName
+                property ads.attributeId "5"
+                property com.fasterxml.jackson.annotation.JsonProperty "PayerName"
+                #update;
+    string planName
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "PlanName"
+                #update;
+    syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PlanType planType
+                property ads.attributeId "11"
+                property com.fasterxml.jackson.annotation.JsonProperty "PlanType"
+                #update;
+    string policyNumber
+                property ads.attributeId "10"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    string policyType
+                property ads.attributeId "8"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyType"
+                #update;
+    string status
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "Status"
+                #update;
+    VerificationOfBenefitsResponse(string IPAName, 
+        boolean IPARisk, 
+        string groupName, 
+        string groupNumber, 
+        string patientState, 
+        string payer, 
+        string payerName, 
+        string planName, 
+        syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PlanType planType, 
+        string policyNumber, 
+        string policyType, 
+        string status)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    VerificationOfBenefitsResponse()
+                #dataio.default;
+}
+
+class WashingtonBCBSNetworkSelectionOutput
+        property ads.typeId "15"
+        property com.fasterxml.jackson.annotation.JsonTypeName "WashingtonBCBSNetworkSelectionOutput"
+        #de.generated
+{
+    string policyNumber
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "PolicyNumber"
+                #update;
+    string washingtonBCBSNetworkSelection
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "WashingtonBCBSNetworkSelection"
+                #update;
+    WashingtonBCBSNetworkSelectionOutput(string policyNumber, string washingtonBCBSNetworkSelection)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    WashingtonBCBSNetworkSelectionOutput()
+                #dataio.default;
+}
+
+class ZipCode
+        property ads.typeId "1"
+        property com.fasterxml.jackson.annotation.JsonTypeName "Zip Code"
+        #de.generated
+{
+    string countyName
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "CountyName"
+                #update;
+    string state
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "State"
+                #update;
+    string zipCode
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "ZipCode"
+                #update;
+    ZipCode(string countyName, string state, string zipCode)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    ZipCode()
+                #dataio.default;
+}
+

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.ibm.rules.studio.model.decisionservice:Operation xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:com.ibm.rules.studio.model.decisionservice="http://com.ibm.rules.studio/model/decisionservice.ecore" rulesetName="operation" targetRuleProjectName="BCBS Network Selection">
+  <name>BCBS_Network_Selection</name>
+  <uuid>611c3a4b-32e0-40ee-9cc4-4a3b9a05193c</uuid>
+  <decisionModel href="../rules/decisionModel.dmo#d2ef9dc7-fb1f-40c8-8559-5bd7a9fb7440"/>
+  <targetRuleProject href="../../BCBS%20Network%20Selection#3924a92d-70a0-4b47-bc9f-4ea551d8c957"/>
+</com.ibm.rules.studio.model.decisionservice:Operation>

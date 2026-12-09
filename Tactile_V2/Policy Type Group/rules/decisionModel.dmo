@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.ibm.rules.studio.model.decisionmodel:DecisionModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:com.ibm.rules.studio.model.decisionmodel="http://com.ibm.rules.studio/model/decisionmodel.ecore">
+  <name>decisionModel</name>
+  <uuid>77da7f9b-2ad1-4688-b961-b5cec8851f1d</uuid>
+  <locale>en_US</locale>
+  <definition><definitions xmlns="http://www.omg.org/spec/DMN/20180521/MODEL/" id="decisions" name="diagram" namespace="">
+    <extensionElements>
+        <locale xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" id="en_US"/>
+    </extensionElements>
+    <inputData id="node_0" name="Verification of Benefits Response">
+        <extensionElements>
+            <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+            </initialization>
+        </extensionElements>
+        <variable id="node_0_ii" name="Verification of Benefits Response" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse[]"/>
+    </inputData>
+    <decision id="node_1" name="Policy Type Group">
+        <extensionElements>
+            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
+                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse" collection="true" name="Verification of Benefits Response"/>
+                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
+                <rule defaultRule="false" href="node_1/initial.drl" kind="BusinessRule" name="initial"/>
+                <rule defaultRule="false" href="node_1/Policy%20Type%20Group.dmt" kind="DecisionTable" name="Policy Type Group"/>
+                <rule defaultRule="false" href="node_1/drop.drl" kind="BusinessRule" name="drop"/>
+            </ruleset>
+        </extensionElements>
+        <variable id="node_1_ii" name="Policy Type Group" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput[]"/>
+        <informationRequirement>
+            <requiredInput href="#node_0"/>
+        </informationRequirement>
+    </decision>
+</definitions>
+</definition>
+</com.ibm.rules.studio.model.decisionmodel:DecisionModel>

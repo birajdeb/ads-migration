@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.dt:DecisionTable xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.dt="http://ilog.rules.studio/model/dt.ecore">
+  <name> Kansas BCBS Network Selection</name>
+  <uuid>308c9489-4c3f-4dfb-b7e9-917fb13bfa4b</uuid>
+  <locale>en_US</locale>
+  <definition><DT xmlns="http://schemas.ilog.com/Rules/7.0/DecisionTable" Version="7.0">
+    <Body>
+        <Properties>
+            <Property Name="UI.MediaType"><![CDATA[Web]]></Property>
+            <Property Name="UI.RenderBoolean" Type="xs:boolean"><![CDATA[true]]></Property>
+        </Properties>
+        <Preconditions>
+            <Text><![CDATA[definitions
+set 'a verifications of Benefits Response' to a Verification of Benefits Response in 'Verification of Benefits Response';
+set 'a Policy Type Group Output' to a Policy Type Group Output in 'Policy Type Group' where the Policy Number of this Policy Type Group Output is the Policy Number of 'a verifications of Benefits Response' ;
+set 'a Zip Code' to a Zip Code in 'Zip Code';
+if the Policy Number of 'a verifications of Benefits Response' is not one of the Policy Numbers of decision and
+the Patient State of 'a verifications of Benefits Response' is the State of 'a Zip Code' ]]></Text>
+        </Preconditions>
+        <Structure>
+            <ConditionDefinitions>
+                <ConditionDefinition Id="C0">
+                    <Properties>
+                        <Property Name="Check.Overlap" Type="xs:boolean"><![CDATA[false]]></Property>
+                        <Property Name="Check.Gap" Type="xs:boolean"><![CDATA[false]]></Property>
+                    </Properties>
+                    <ExpressionDefinition>
+                        <Text><![CDATA[the State of 'a Zip Code' is <a string> ]]></Text>
+                    </ExpressionDefinition>
+                </ConditionDefinition>
+                <ConditionDefinition Id="C1">
+                    <ExpressionDefinition>
+                        <Text><![CDATA[the County Name of 'a Zip Code' is <a string> ]]></Text>
+                    </ExpressionDefinition>
+                </ConditionDefinition>
+                <ConditionDefinition Id="C3">
+                    <Properties>
+                        <Property Name="Check.Overlap" Type="xs:boolean"><![CDATA[false]]></Property>
+                        <Property Name="Check.Gap" Type="xs:boolean"><![CDATA[false]]></Property>
+                    </Properties>
+                    <ExpressionDefinition>
+                        <Text><![CDATA[the Policy Type Group of 'a Policy Type Group Output' is <a Policy Type Group> ]]></Text>
+                    </ExpressionDefinition>
+                </ConditionDefinition>
+            </ConditionDefinitions>
+            <ActionDefinitions>
+                <ActionDefinition Id="A0">
+                    <ExpressionDefinition>
+                        <Text><![CDATA[add a new Kansas BCBS Network Selection Output where
+	the Kansas BCBS Network Selection is <Kansas BCBS Network Selection> , 
+	the Policy Number is the Policy Number of 'a verifications of Benefits Response' to decision]]></Text>
+                    </ExpressionDefinition>
+                </ActionDefinition>
+            </ActionDefinitions>
+        </Structure>
+        <Contents>
+            <Partition DefId="C0">
+                <Condition>
+                    <Expression>
+                        <Param><![CDATA["KS"]]></Param>
+                    </Expression>
+                    <Partition DefId="C1">
+                        <Condition>
+                            <Expression>
+                                <Text><![CDATA[<an object> is one of <objects>]]></Text>
+                                <Param><![CDATA[{ "Allen County" , "Anderson County" , "Atchison County" , "Barber County" , "Barton County" , "Bourbon County" , "Brown County" , "Butler County" , "Chase County" , "Chautauqua County" , "Cherokee County" , "Cheyenne County" , "Clark County" , "Clay County" , "Cloud County" , "Coffey County" , "Comanche County" , "Cowley County" , "Crawford County" , "Decatur County" , "Dickinson County" , "Doniphan County" , "Douglas County" , "Edwards County" , "Elk County", "Ellis County", "Ellsworth County", "Finney County", "Ford County", "Franklin County", "Geary County", "Gove County", "Graham County", "Grant County", "Gray County", "Greeley County", "Greenwood County", "Hamilton County", "Harper County", "Harvey County", "Haskell County", "Hodgeman County", "Jackson County", "Jefferson County", "Jewell County", "Kearny County", "Kingman County", "Kiowa County", "Labette County", "Lane County", "Leavenworth County", "Lincoln County", "Linn County", "Logan County", "Lyon County", "Marion County", "Marshall County", "McPherson County", "Meade County", "Miami County", "Mitchell County", "Montgomery County", "Morris County", "Morton County", "Nemaha County", "Neosho County", "Ness County", "Norton County", "Osage County", "Osborne County", "Ottawa County", "Pawnee County", "Phillips County", "Pottawatomie County", "Pratt County", "Rawlins County", "Reno County", "Republic County", "Rice County", "Riley County", "Rooks County", "Rush County", "Russell County", "Saline County", "Scott County", "Sedgwick County", "Seward County", "Shawnee County", "Sheridan County", "Sherman County", "Smith County", "Stafford County", "Stanton County", "Stevens County", "Sumner County", "Thomas County", "Trego County", "Wabaunsee County", "Wallace County", "Washington County", "Wichita County", "Wilson County", "Woodson County" }]]></Param>
+                            </Expression>
+                            <Partition DefId="C3">
+                                <Condition>
+                                    <Expression>
+                                        <Param><![CDATA[Mcare Adv]]></Param>
+                                    </Expression>
+                                    <ActionSet>
+                                        <Action DefId="A0">
+                                            <Expression>
+                                                <Param><![CDATA["N01688"]]></Param>
+                                            </Expression>
+                                        </Action>
+                                    </ActionSet>
+                                </Condition>
+                            </Partition>
+                        </Condition>
+                    </Partition>
+                </Condition>
+                <Condition>
+                    <Expression>
+                        <Param><![CDATA["KS"]]></Param>
+                    </Expression>
+                    <Partition DefId="C1">
+                        <Condition>
+                            <Expression>
+                                <Text><![CDATA[<an object> is one of <objects>]]></Text>
+                                <Param><![CDATA[{ "Allen County", "Anderson County", "Atchison County", "Barber County", "Barton County", "Bourbon County", "Brown County", "Butler County", "Chase County", "Chautauqua County", "Cherokee County", "Cheyenne County", "Clark County", "Clay County", "Cloud County", "Coffey County", "Comanche County", "Cowley County", "Crawford County", "Decatur County", "Dickinson County", "Doniphan County", "Douglas County", "Edwards County", "Elk County", "Ellis County", "Ellsworth County", "Finney County", "Ford County", "Franklin County", "Geary County", "Gove County", "Graham County", "Grant County", "Gray County", "Greeley County", "Greenwood County", "Hamilton County", "Harper County", "Harvey County", "Haskell County", "Hodgeman County", "Jackson County", "Jefferson County", "Jewell County", "Kearny County", "Kingman County", "Kiowa County", "Labette County", "Lane County", "Leavenworth County", "Lincoln County", "Linn County", "Logan County", "Lyon County", "Marion County", "Marshall County", "McPherson County", "Meade County", "Miami County", "Mitchell County", "Montgomery County", "Morris County", "Morton County", "Nemaha County", "Neosho County", "Ness County", "Norton County", "Osage County", "Osborne County", "Ottawa County", "Pawnee County", "Phillips County", "Pottawatomie County", "Pratt County", "Rawlins County", "Reno County", "Republic County", "Rice County", "Riley County", "Rooks County", "Rush County", "Russell County", "Saline County", "Scott County", "Sedgwick County", "Seward County", "Shawnee County", "Sheridan County", "Sherman County", "Smith County", "Stafford County", "Stanton County", "Stevens County", "Sumner County", "Thomas County", "Trego County", "Wabaunsee County", "Wallace County", "Washington County", "Wichita County", "Wilson County", "Woodson County" }]]></Param>
+                            </Expression>
+                            <Partition DefId="C3">
+                                <Condition>
+                                    <Expression>
+                                        <Text><![CDATA[<an object> is not <an object>]]></Text>
+                                        <Param><![CDATA[Mcare Adv]]></Param>
+                                    </Expression>
+                                    <ActionSet>
+                                        <Action DefId="A0">
+                                            <Expression>
+                                                <Param><![CDATA["N00110"]]></Param>
+                                            </Expression>
+                                        </Action>
+                                    </ActionSet>
+                                </Condition>
+                            </Partition>
+                        </Condition>
+                    </Partition>
+                </Condition>
+                <Condition>
+                    <Expression>
+                        <Param><![CDATA["KS"]]></Param>
+                    </Expression>
+                    <Partition DefId="C1">
+                        <Condition>
+                            <Expression>
+                                <Text><![CDATA[<an object> is one of <objects>]]></Text>
+                                <Param><![CDATA[{ "Johnson County" , "Wyandotte County" }]]></Param>
+                            </Expression>
+                            <ActionSet>
+                                <Action DefId="A0">
+                                    <Expression>
+                                        <Param><![CDATA["N00139"]]></Param>
+                                    </Expression>
+                                </Action>
+                            </ActionSet>
+                        </Condition>
+                    </Partition>
+                </Condition>
+            </Partition>
+        </Contents>
+    </Body>
+    <Resources DefaultLocale="en_US">
+        <ResourceSet Locale="en_US">
+            <Data Name="Definitions(C0)#HeaderText"><![CDATA[Zip Code.State]]></Data>
+            <Data Name="Definitions(C1)#HeaderText"><![CDATA[County Name]]></Data>
+            <Data Name="Definitions(C3)#HeaderText"><![CDATA[Policy Type Group]]></Data>
+            <Data Name="Definitions(A0)#HeaderText"><![CDATA[Kansas BCBS Network Selection]]></Data>
+        </ResourceSet>
+    </Resources>
+</DT>
+</definition>
+</ilog.rules.studio.model.dt:DecisionTable>

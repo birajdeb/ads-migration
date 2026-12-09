@@ -1,0 +1,188 @@
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSAPayerType
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSAPayerType#concept.label = BCBSA Payer Type
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSAPayerType.BC#instance.label = BC
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSAPayerType.BCBS#instance.label = BCBS
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSAPayerType.BS#instance.label = BS
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSAPayerType.notBCBSA#instance.label = Not BCBSA
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput#concept.label = BCBS MCare Advantage State Specific Network Selection Output
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput.BCBSMCareAdvantageStateSpecificNetworkSelection#phrase.action = set the BCBS MCare Advantage State Specific Network Selection of {this} to {BCBS MCare Advantage State Specific Network Selection}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput.BCBSMCareAdvantageStateSpecificNetworkSelection#phrase.navigation = {BCBS MCare Advantage State Specific Network Selection} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput(java.lang.String,java.lang.String)#phrase.navigation = a new {BCBS MCare Advantage State Specific Network Selection Output} where {0, BCBS MCare Advantage State Specific Network Selection} {1, Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMCareAdvantageStateSpecificNetworkSelectionOutput.policyNumber#phrase.navigation = {Policy Number} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMcaidStateSpecificNetworkSelectionOutput
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMcaidStateSpecificNetworkSelectionOutput#concept.label = BCBS Mcaid State Specific Network Selection Output
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMcaidStateSpecificNetworkSelectionOutput.BCBSMcaidStateSpecificNetworkSelection#phrase.action = set the BCBS Mcaid State Specific Network Selection of {this} to {BCBS Mcaid State Specific Network Selection}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMcaidStateSpecificNetworkSelectionOutput.BCBSMcaidStateSpecificNetworkSelection#phrase.navigation = {BCBS Mcaid State Specific Network Selection} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMcaidStateSpecificNetworkSelectionOutput.BCBSMcaidStateSpecificNetworkSelectionOutput(java.lang.String,java.lang.String)#phrase.navigation = a new {BCBS Mcaid State Specific Network Selection Output} where {0, BCBS Mcaid State Specific Network Selection} {1, Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMcaidStateSpecificNetworkSelectionOutput.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSMcaidStateSpecificNetworkSelectionOutput.policyNumber#phrase.navigation = {Policy Number} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSNetworkSelectionOutput
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSNetworkSelectionOutput#concept.label = BCBS Network Selection Output
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSNetworkSelectionOutput.BCBSNetworkSelection#phrase.action = set the BCBS Network Selection of {this} to {BCBS Network Selection}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSNetworkSelectionOutput.BCBSNetworkSelection#phrase.navigation = {BCBS Network Selection} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSNetworkSelectionOutput.BCBSNetworkSelectionOutput(java.lang.String,java.lang.String)#phrase.navigation = a new {BCBS Network Selection Output} where {0, BCBS Network Selection} {1, Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSNetworkSelectionOutput.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSNetworkSelectionOutput.policyNumber#phrase.navigation = {Policy Number} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSOverrideNetworkIDOutput
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSOverrideNetworkIDOutput#concept.label = BCBS Override Network ID Output
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSOverrideNetworkIDOutput.BCBSOverrideNetworkID#phrase.action = set the BCBS Override Network ID of {this} to {BCBS Override Network ID}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSOverrideNetworkIDOutput.BCBSOverrideNetworkID#phrase.navigation = {BCBS Override Network ID} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSOverrideNetworkIDOutput.BCBSOverrideNetworkIDOutput(java.lang.String,java.lang.String)#phrase.navigation = a new {BCBS Override Network ID Output} where {0, BCBS Override Network ID} {1, Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSOverrideNetworkIDOutput.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSOverrideNetworkIDOutput.policyNumber#phrase.navigation = {Policy Number} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType#concept.label = BCBS Payer Type
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType.BCBSAPayerType#phrase.action = set the BCBSA Payer Type of {this} to {BCBSA Payer Type}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType.BCBSAPayerType#phrase.clearer = clear the BCBSA Payer Type of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType.BCBSAPayerType#phrase.navigation = {BCBSA Payer Type} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType.BCBSPayerType(syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSAPayerType,java.lang.String)#phrase.navigation = a new {BCBS Payer Type} where {0, BCBSA Payer Type} {1, Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCBSPayerType.policyNumber#phrase.navigation = {Policy Number} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput#concept.label = BC or BS State Specific Network Selection Output
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput.BCOrBSStateSpecificNetworkSelection#phrase.action = set the BC or BS State Specific Network Selection of {this} to {BC or BS State Specific Network Selection}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput.BCOrBSStateSpecificNetworkSelection#phrase.navigation = {BC or BS State Specific Network Selection} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput.BCOrBSStateSpecificNetworkSelectionOutput(java.lang.String,java.lang.String)#phrase.navigation = a new {BC or BS State Specific Network Selection Output} where {0, BC or BS State Specific Network Selection} {1, Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput.policyNumber#phrase.navigation = {Policy Number} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.KansasBCBSNetworkSelectionOutput
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.KansasBCBSNetworkSelectionOutput#concept.label = Kansas BCBS Network Selection Output
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.KansasBCBSNetworkSelectionOutput.KansasBCBSNetworkSelectionOutput(java.lang.String,java.lang.String)#phrase.navigation = a new {Kansas BCBS Network Selection Output} where {0, Kansas BCBS Network Selection} {1, Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.KansasBCBSNetworkSelectionOutput.kansasBCBSNetworkSelection#phrase.action = set the Kansas BCBS Network Selection of {this} to {Kansas BCBS Network Selection}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.KansasBCBSNetworkSelectionOutput.kansasBCBSNetworkSelection#phrase.navigation = {Kansas BCBS Network Selection} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.KansasBCBSNetworkSelectionOutput.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.KansasBCBSNetworkSelectionOutput.policyNumber#phrase.navigation = {Policy Number} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.MissouriBCBSNetworkSelectionOutput
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.MissouriBCBSNetworkSelectionOutput#concept.label = Missouri BCBS Network Selection Output
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.MissouriBCBSNetworkSelectionOutput.MissouriBCBSNetworkSelectionOutput(java.lang.String,java.lang.String)#phrase.navigation = a new {Missouri BCBS Network Selection Output} where {0, Missouri BCBS Network Selection} {1, Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.MissouriBCBSNetworkSelectionOutput.missouriBCBSNetworkSelection#phrase.action = set the Missouri BCBS Network Selection of {this} to {Missouri BCBS Network Selection}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.MissouriBCBSNetworkSelectionOutput.missouriBCBSNetworkSelection#phrase.navigation = {Missouri BCBS Network Selection} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.MissouriBCBSNetworkSelectionOutput.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.MissouriBCBSNetworkSelectionOutput.policyNumber#phrase.navigation = {Policy Number} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.NewYorkBCBSNetworkSelectionOutput
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.NewYorkBCBSNetworkSelectionOutput#concept.label = New York BCBS Network Selection Output
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.NewYorkBCBSNetworkSelectionOutput.NewYorkBCBSNetworkSelectionOutput(java.lang.String,java.lang.String)#phrase.navigation = a new {New York BCBS Network Selection Output} where {0, New York BCBS Network Selection} {1, Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.NewYorkBCBSNetworkSelectionOutput.newYorkBCBSNetworkSelection#phrase.action = set the New York BCBS Network Selection of {this} to {New York BCBS Network Selection}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.NewYorkBCBSNetworkSelectionOutput.newYorkBCBSNetworkSelection#phrase.navigation = {New York BCBS Network Selection} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.NewYorkBCBSNetworkSelectionOutput.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.NewYorkBCBSNetworkSelectionOutput.policyNumber#phrase.navigation = {Policy Number} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PennsylvaniaBCBSNetworkSelectionOutput
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PennsylvaniaBCBSNetworkSelectionOutput#concept.label = Pennsylvania BCBS Network Selection Output
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PennsylvaniaBCBSNetworkSelectionOutput.PennsylvaniaBCBSNetworkSelectionOutput(java.lang.String,java.lang.String)#phrase.navigation = a new {Pennsylvania BCBS Network Selection Output} where {0, Pennsylvania BCBS Network Selection} {1, Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PennsylvaniaBCBSNetworkSelectionOutput.pennsylvaniaBCBSNetworkSelection#phrase.action = set the Pennsylvania BCBS Network Selection of {this} to {Pennsylvania BCBS Network Selection}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PennsylvaniaBCBSNetworkSelectionOutput.pennsylvaniaBCBSNetworkSelection#phrase.navigation = {Pennsylvania BCBS Network Selection} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PennsylvaniaBCBSNetworkSelectionOutput.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PennsylvaniaBCBSNetworkSelectionOutput.policyNumber#phrase.navigation = {Policy Number} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PlanType
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PlanType#concept.label = Plan Type
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PlanType.essential#instance.label = Essential
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PlanType.exchange#instance.label = Exchange
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PlanType.medicaid#instance.label = Medicaid
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PlanType.medicare#instance.label = Medicare
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup#concept.label = Policy Type Group
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.BCBSDual#instance.label = BCBS Dual
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.BCBSEPO#instance.label = BCBS EPO
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.BCBSEssential#instance.label = BCBS Essential
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.BCBSIndemnity#instance.label = BCBS Indemnity
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.BCBSPPO#instance.label = BCBS PPO
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.EPO#instance.label = EPO
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.commercial#instance.label = Commercial
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.distributor#instance.label = Distributor
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.dual#instance.label = Dual
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.exchange#instance.label = Exchange
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.homeAuto#instance.label = Home Auto
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.indemnity#instance.label = Indemnity
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.mcareAdv#instance.label = Mcare Adv
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.medicaid#instance.label = Medicaid
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.medicare#instance.label = Medicare
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.medicareCost#instance.label = Medicare Cost
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.medicareSupplement#instance.label = Medicare Supplement
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.none#instance.label = None
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.other#instance.label = Other
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup.workComp#instance.label = Work Comp
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput#concept.documentation = 
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput#concept.label = Policy Type Group Output
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput.PolicyTypeGroupOutput(java.lang.String,syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroup)#phrase.navigation = a new {Policy Type Group Output} where {0, Policy Number} {1, Policy Type Group}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput.policyNumber#phrase.navigation = {Policy Number} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput.policyTypeGroup#phrase.action = set the Policy Type Group of {this} to {Policy Type Group}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput.policyTypeGroup#phrase.clearer = clear the Policy Type Group of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput.policyTypeGroup#phrase.navigation = {Policy Type Group} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.StateSpecificBCBSNetworkSelectionOutput
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.StateSpecificBCBSNetworkSelectionOutput#concept.label = State Specific BCBS Network Selection Output
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.StateSpecificBCBSNetworkSelectionOutput.StateSpecificBCBSNetworkSelectionOutput(java.lang.String,java.lang.String)#phrase.navigation = a new {State Specific BCBS Network Selection Output} where {0, Policy Number} {1, State Specific BCBS Network Selection}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.StateSpecificBCBSNetworkSelectionOutput.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.StateSpecificBCBSNetworkSelectionOutput.policyNumber#phrase.navigation = {Policy Number} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.StateSpecificBCBSNetworkSelectionOutput.stateSpecificBCBSNetworkSelection#phrase.action = set the State Specific BCBS Network Selection of {this} to {State Specific BCBS Network Selection}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.StateSpecificBCBSNetworkSelectionOutput.stateSpecificBCBSNetworkSelection#phrase.navigation = {State Specific BCBS Network Selection} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse#concept.label = Verification of Benefits Response
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.IPAName#phrase.action = set the IPA Name of {this} to {IPA Name}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.IPAName#phrase.navigation = {IPA Name} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.IPARisk#phrase.action[0] = {this} gets IPA Risk only if {IPA Risk}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.IPARisk#phrase.action[1] = make it {IPA Risk} that {this} is IPA Risk
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.IPARisk#phrase.action[1].deprecated = true
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.IPARisk#phrase.navigation = {this} is IPA Risk
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.IPARisk#phrase.negative_predicate = {this} is not IPA Risk
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.IPARisk#phrase.negative_predicate_setter = {this} does not get IPA Risk
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.IPARisk#phrase.positive_predicate_setter = {this} gets IPA Risk
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.VerificationOfBenefitsResponse(java.lang.String,boolean,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PlanType,java.lang.String,java.lang.String,java.lang.String)#phrase.navigation = a new {Verification of Benefits Response} where {0, IPA Name} {1, IPA Risk} {2, Group Name} {3, Group Number} {4, Patient State} {5, Payer} {6, Payer Name} {7, Plan Name} {8, Plan Type} {9, Policy Number} {10, Policy Type} {11, Status}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.groupName#phrase.action = set the Group Name of {this} to {Group Name}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.groupName#phrase.navigation = {Group Name} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.groupNumber#phrase.action = set the Group Number of {this} to {Group Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.groupNumber#phrase.navigation = {Group Number} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.patientState#phrase.action = set the Patient State of {this} to {Patient State}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.patientState#phrase.navigation = {Patient State} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.payer#phrase.action = set the Payer of {this} to {Payer}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.payer#phrase.navigation = {Payer} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.payerName#phrase.action = set the Payer Name of {this} to {Payer Name}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.payerName#phrase.navigation = {Payer Name} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.planName#phrase.action = set the Plan Name of {this} to {Plan Name}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.planName#phrase.navigation = {Plan Name} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.planType#phrase.action = set the Plan Type of {this} to {Plan Type}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.planType#phrase.clearer = clear the Plan Type of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.planType#phrase.navigation = {Plan Type} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.policyNumber#phrase.navigation = {Policy Number} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.policyType#phrase.action = set the Policy Type of {this} to {Policy Type}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.policyType#phrase.navigation = {Policy Type} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.status#phrase.action = set the Status of {this} to {Status}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.VerificationOfBenefitsResponse.status#phrase.navigation = {Status} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.WashingtonBCBSNetworkSelectionOutput
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.WashingtonBCBSNetworkSelectionOutput#concept.label = Washington BCBS Network Selection Output
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.WashingtonBCBSNetworkSelectionOutput.WashingtonBCBSNetworkSelectionOutput(java.lang.String,java.lang.String)#phrase.navigation = a new {Washington BCBS Network Selection Output} where {0, Policy Number} {1, Washington BCBS Network Selection}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.WashingtonBCBSNetworkSelectionOutput.policyNumber#phrase.action = set the Policy Number of {this} to {Policy Number}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.WashingtonBCBSNetworkSelectionOutput.policyNumber#phrase.navigation = {Policy Number} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.WashingtonBCBSNetworkSelectionOutput.washingtonBCBSNetworkSelection#phrase.action = set the Washington BCBS Network Selection of {this} to {Washington BCBS Network Selection}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.WashingtonBCBSNetworkSelectionOutput.washingtonBCBSNetworkSelection#phrase.navigation = {Washington BCBS Network Selection} of {this}
+
+# syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode#concept.label = Zip Code
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode.ZipCode(java.lang.String,java.lang.String,java.lang.String)#phrase.navigation = a new {Zip Code} where {0, County Name} {1, State} {2, Zip Code}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode.countyName#phrase.action = set the County Name of {this} to {County Name}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode.countyName#phrase.navigation = {County Name} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode.state#phrase.action = set the State of {this} to {State}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode.state#phrase.navigation = {State} of {this}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode.zipCode#phrase.action = set the Zip Code of {this} to {Zip Code}
+syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.ZipCode.zipCode#phrase.navigation = {Zip Code} of {this}

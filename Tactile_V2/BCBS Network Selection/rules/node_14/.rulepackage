@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.base:RulePackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.base="http://ilog.rules.studio/model/base.ecore">
+  <name>node_14</name>
+  <uuid>2ce2e4fe-0a14-4858-a5b1-03e31ea67e1f</uuid>
+</ilog.rules.studio.model.base:RulePackage>

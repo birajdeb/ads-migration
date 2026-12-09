@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.ibm.rules.studio.model.decisionservice:Operation xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:com.ibm.rules.studio.model.decisionservice="http://com.ibm.rules.studio/model/decisionservice.ecore" rulesetName="operation" targetRuleProjectName="Policy Type Group">
+  <name>Policy_Type_Group</name>
+  <uuid>dc985947-d6bb-4b83-9ee3-fc20919bb256</uuid>
+  <decisionModel href="../rules/decisionModel.dmo#77da7f9b-2ad1-4688-b961-b5cec8851f1d"/>
+  <targetRuleProject href="../../Policy%20Type%20Group#9a0af790-41ab-4787-8294-a698179dfcce"/>
+</com.ibm.rules.studio.model.decisionservice:Operation>

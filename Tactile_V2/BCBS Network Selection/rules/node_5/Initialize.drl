@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.brl:ActionRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.brl="http://ilog.rules.studio/model/brl.ecore">
+  <name>Initialize</name>
+  <uuid>8f7460df-b543-48ca-a051-afeba725bc03</uuid>
+  <locale>en_US</locale>
+  <definition><![CDATA[add a new Missouri BCBS Network Selection Output where
+		the Policy Number is "-"  to decision ;]]></definition>
+</ilog.rules.studio.model.brl:ActionRule>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.brl:ActionRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.brl="http://ilog.rules.studio/model/brl.ecore">
+  <name>initialize</name>
+  <uuid>16a6012f-193d-4115-a350-08c4be319fb0</uuid>
+  <locale>en_US</locale>
+  <definition><![CDATA[add a new BCBS Payer Type where
+		the Policy Number is "-" to decision ;]]></definition>
+</ilog.rules.studio.model.brl:ActionRule>
