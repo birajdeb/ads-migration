@@ -1,33 +1,47 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<com.ibm.rules.studio.model.decisionmodel:DecisionModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:com.ibm.rules.studio.model.decisionmodel="http://com.ibm.rules.studio/model/decisionmodel.ecore">
-  <name>decisionModel</name>
-  <uuid>24df5d31-6410-48c3-9aba-257a830a383a</uuid>
-  <locale>en_US</locale>
-  <definition><definitions xmlns="http://www.omg.org/spec/DMN/20180521/MODEL/" id="decisions" name="diagram" namespace="">
-    <extensionElements>
-        <locale xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" id="en_US"/>
-    </extensionElements>
-    <inputData id="node_0" name="Policy Type Group">
-        <extensionElements>
-            <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
-            </initialization>
-        </extensionElements>
-        <variable id="node_0_ii" name="Policy Type Group" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput[]"/>
-    </inputData>
-    <decision id="node_1" name="BC or BS State Specific Network Selection">
-        <extensionElements>
-            <ruleset xmlns="http://www.ibm.com/spec/ODM/dmn.xsd" conflictResolution="sequence">
-                <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
-                <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput" collection="true" name="BC or BS State Specific Network Selection"/>
-                <rule defaultRule="false" href="node_1/BC%20or%20BS%20State%20Specific%20Network%20Selection.dmt" kind="DecisionTable" name="BC or BS State Specific Network Selection"/>
-            </ruleset>
-        </extensionElements>
-        <variable id="node_1_ii" name="BC or BS State Specific Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput[]"/>
-        <informationRequirement>
-            <requiredInput href="#node_0"/>
-        </informationRequirement>
-    </decision>
-</definitions>
-</definition>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<com.ibm.rules.studio.model.decisionmodel:DecisionModel xmlns:com.ibm.rules.studio.model.decisionmodel="http://com.ibm.rules.studio/model/decisionmodel.ecore" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0">
+    <name>decisionModel</name>
+    <uuid>24df5d31-6410-48c3-9aba-257a830a383a</uuid>
+    <locale>en_US</locale>
+    <definition>
+        <definitions id="decisions" name="diagram" namespace="" xmlns="http://www.omg.org/spec/DMN/20180521/MODEL/">
+            <extensionElements>
+                <locale id="en_US" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd"/>
+            </extensionElements>
+            <inputData id="node_0" name="Policy Type Group">
+                <extensionElements>
+                    <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
+                    </initialization>
+                </extensionElements>
+                <variable id="node_0_ii" name="Policy Type Group" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput[]"/>
+            </inputData>
+            <decision id="node_1" name="BC or BS State Specific Network Selection">
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.PolicyTypeGroupOutput" collection="true" name="Policy Type Group"/>
+                        <input bomType="java.lang.Double" collection="false" name="Input DataDMSAdmin"/>
+                        <output bomType="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput" collection="true" name="BC or BS State Specific Network Selection"/>
+                        <rule defaultRule="false" href="node_1/BC%20or%20BS%20State%20Specific%20Network%20Selection.dmt" kind="DecisionTable" name="BC or BS State Specific Network Selection"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_1_ii" name="BC or BS State Specific Network Selection" typeRef="syadav_bluepolaris.com.tactile_phase2.tactile_v2.data.BCOrBSStateSpecificNetworkSelectionOutput[]"/>
+                <informationRequirement>
+                    <requiredInput href="#node_0"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_2"/>
+                </informationRequirement>
+            </decision>
+            <inputData id="node_2" name="Input DataDMSAdmin">
+                <description/>
+                <extensionElements>
+                    <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <output bomType="java.lang.Double" collection="false" name="Input DataDMSAdmin"/>
+                    </initialization>
+                </extensionElements>
+                <variable id="node_2_var" name="Input DataDMSAdmin" typeRef="java.lang.Double"/>
+            </inputData>
+        </definitions>
+    </definition>
 </com.ibm.rules.studio.model.decisionmodel:DecisionModel>
