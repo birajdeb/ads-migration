@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<com.ibm.rules.studio.model.decisionmodel:DecisionModel xmlns:com.ibm.rules.studio.model.decisionmodel="http://com.ibm.rules.studio/model/decisionmodel.ecore" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0">
+    <name>decisionModel</name>
+    <uuid>6fc45a24-478e-4e7c-acaa-3c0fe218f293</uuid>
+    <locale>en_US</locale>
+    <definition>
+        <definitions id="decisions" name="Appeal for Postal Life Insurance" namespace="" xmlns="http://www.omg.org/spec/DMN/20180521/MODEL/">
+            <extensionElements>
+                <locale id="en_US" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd"/>
+            </extensionElements>
+            <decision id="node_1" name="Death Claim Acceptability">
+                <description/>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="user1.TestPublishADS_two.bom.PLIRPLIDeathClaim" collection="false" name="PLIRPLI Death Claim"/>
+                        <output bomType="user1.TestPublishADS_two.bom.DeathClaimAcceptabilityEnums" collection="false" name="Death Claim Acceptability"/>
+                        <rule defaultRule="false" href="node_1/Death%20Claim%20Acceptability.dmt" kind="DecisionTable" name="Death Claim Acceptability"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_1_ii" name="Death Claim Acceptability" typeRef="user1.TestPublishADS_two.bom.DeathClaimAcceptabilityEnums"/>
+                <informationRequirement>
+                    <requiredInput href="#node_10"/>
+                </informationRequirement>
+                <knowledgeRequirement>
+                    <requiredKnowledge href="#node_15"/>
+                </knowledgeRequirement>
+                <knowledgeRequirement>
+                    <requiredKnowledge href="#node_16"/>
+                </knowledgeRequirement>
+            </decision>
+            <decision id="node_2" name="Appeal Order Approval">
+                <description/>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="java.lang.Boolean" collection="false" name="Appeal Submission Allowance"/>
+                        <input bomType="java.lang.Boolean" collection="false" name="Appeal Eligibility"/>
+                        <input bomType="user1.TestPublishADS_two.bom.AppealOrder" collection="false" name="Appeal Order"/>
+                        <input bomType="user1.TestPublishADS_two.bom.AppealRegister1" collection="false" name="Appeal Register 1"/>
+                        <output bomType="java.lang.Boolean" collection="false" name="Appeal Order Approval"/>
+                        <rule defaultRule="false" href="node_2/Appeal%20Order%20Approval.dmt" kind="DecisionTable" name="Appeal Order Approval"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_2_ii" name="Appeal Order Approval" typeRef="java.lang.Boolean"/>
+                <informationRequirement>
+                    <requiredInput href="#node_5"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_7"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_9"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_11"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_3" name="Approving Authority Selection">
+                <description/>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="java.lang.Boolean" collection="false" name="Appeal Delay Satisfaction"/>
+                        <output bomType="java.lang.String" collection="false" name="Approving Authority Selection"/>
+                        <rule defaultRule="false" href="node_3/Approving%20Authority%20Selection.dmt" kind="DecisionTable" name="Approving Authority Selection"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_3_ii" name="Approving Authority Selection" typeRef="java.lang.String"/>
+                <informationRequirement>
+                    <requiredInput href="#node_4"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_4" name="Appeal Delay Satisfaction">
+                <description/>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="user1.TestPublishADS_two.bom.CauseOfDelay" collection="false" name="Cause of Delay"/>
+                        <output bomType="java.lang.Boolean" collection="false" name="Appeal Delay Satisfaction"/>
+                        <rule defaultRule="false" href="node_4/Appeal%20Delay%20Satisfaction.dmt" kind="DecisionTable" name="Appeal Delay Satisfaction"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_4_ii" name="Appeal Delay Satisfaction" typeRef="java.lang.Boolean"/>
+                <informationRequirement>
+                    <requiredInput href="#node_13"/>
+                </informationRequirement>
+                <knowledgeRequirement>
+                    <requiredKnowledge href="#node_16"/>
+                </knowledgeRequirement>
+            </decision>
+            <decision id="node_5" name="Appeal Submission Allowance">
+                <description/>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="java.lang.Boolean" collection="false" name="Appeal Eligibility"/>
+                        <input bomType="user1.TestPublishADS_two.bom.AppellantAppeal" collection="false" name="Appellant Appeal"/>
+                        <output bomType="java.lang.Boolean" collection="false" name="Appeal Submission Allowance"/>
+                        <rule defaultRule="false" href="node_5/Appeal%20Submission%20Allowance.dmt" kind="DecisionTable" name="Appeal Submission Allowance"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_5_ii" name="Appeal Submission Allowance" typeRef="java.lang.Boolean"/>
+                <informationRequirement>
+                    <requiredInput href="#node_7"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_14"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_6" name="Appeal Time Limit Acceptability">
+                <description/>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="java.lang.Boolean" collection="false" name="Appeal Delay Satisfaction"/>
+                        <input bomType="user1.TestPublishADS_two.bom.RejectionLetter" collection="false" name="Rejection Letter"/>
+                        <output bomType="java.lang.Boolean" collection="false" name="Appeal Time Limit Acceptability"/>
+                        <rule defaultRule="false" href="node_6/Appeal%20Time%20Limit%20Acceptability.dmt" kind="DecisionTable" name="Appeal Time Limit Acceptability"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_6_ii" name="Appeal Time Limit Acceptability" typeRef="java.lang.Boolean"/>
+                <informationRequirement>
+                    <requiredInput href="#node_4"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_12"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_7" name="Appeal Eligibility">
+                <description/>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="user1.TestPublishADS_two.bom.DeathClaimAcceptabilityEnums" collection="false" name="Death Claim Acceptability"/>
+                        <input bomType="java.lang.Boolean" collection="false" name="Appeal Time Limit Acceptability"/>
+                        <input bomType="java.lang.Boolean" collection="false" name="Rejection Letter Validity"/>
+                        <output bomType="java.lang.Boolean" collection="false" name="Appeal Eligibility"/>
+                        <rule defaultRule="false" href="node_7/Appeal%20Eligibility.dmt" kind="DecisionTable" name="Appeal Eligibility"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_7_ii" name="Appeal Eligibility" typeRef="java.lang.Boolean"/>
+                <informationRequirement>
+                    <requiredInput href="#node_1"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_6"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_8"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_8" name="Rejection Letter Validity">
+                <description/>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="user1.TestPublishADS_two.bom.RejectionLetter" collection="false" name="Rejection Letter"/>
+                        <output bomType="java.lang.Boolean" collection="false" name="Rejection Letter Validity"/>
+                        <rule defaultRule="false" href="node_8/Rejection%20Letter%20Validity.dmt" kind="DecisionTable" name="Rejection Letter Validity"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_8_ii" name="Rejection Letter Validity" typeRef="java.lang.Boolean"/>
+                <informationRequirement>
+                    <requiredInput href="#node_12"/>
+                </informationRequirement>
+                <knowledgeRequirement>
+                    <requiredKnowledge href="#node_16"/>
+                </knowledgeRequirement>
+            </decision>
+            <inputData id="node_9" name="Appeal Order">
+                <description/>
+                <extensionElements>
+                    <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <output bomType="user1.TestPublishADS_two.bom.AppealOrder" collection="false" name="Appeal Order"/>
+                    </initialization>
+                </extensionElements>
+                <variable id="node_9_var" name="Appeal Order" typeRef="user1.TestPublishADS_two.bom.AppealOrder"/>
+            </inputData>
+            <inputData id="node_10" name="PLIRPLI Death Claim">
+                <description>PLI: Postal Life Insurance RPLI: Rural Postal Life Insurance</description>
+                <extensionElements>
+                    <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <output bomType="user1.TestPublishADS_two.bom.PLIRPLIDeathClaim" collection="false" name="PLIRPLI Death Claim"/>
+                    </initialization>
+                </extensionElements>
+                <variable id="node_10_var" name="PLIRPLI Death Claim" typeRef="user1.TestPublishADS_two.bom.PLIRPLIDeathClaim"/>
+            </inputData>
+            <inputData id="node_11" name="Appeal Register 1">
+                <description/>
+                <extensionElements>
+                    <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <output bomType="user1.TestPublishADS_two.bom.AppealRegister1" collection="false" name="Appeal Register 1"/>
+                    </initialization>
+                </extensionElements>
+                <variable id="node_11_var" name="Appeal Register 1" typeRef="user1.TestPublishADS_two.bom.AppealRegister1"/>
+            </inputData>
+            <inputData id="node_12" name="Rejection Letter">
+                <description/>
+                <extensionElements>
+                    <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <output bomType="user1.TestPublishADS_two.bom.RejectionLetter" collection="false" name="Rejection Letter"/>
+                    </initialization>
+                </extensionElements>
+                <variable id="node_12_var" name="Rejection Letter" typeRef="user1.TestPublishADS_two.bom.RejectionLetter"/>
+            </inputData>
+            <inputData id="node_13" name="Cause of Delay">
+                <description/>
+                <extensionElements>
+                    <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <output bomType="user1.TestPublishADS_two.bom.CauseOfDelay" collection="false" name="Cause of Delay"/>
+                    </initialization>
+                </extensionElements>
+                <variable id="node_13_var" name="Cause of Delay" typeRef="user1.TestPublishADS_two.bom.CauseOfDelay"/>
+            </inputData>
+            <inputData id="node_14" name="Appellant Appeal">
+                <description/>
+                <extensionElements>
+                    <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <output bomType="user1.TestPublishADS_two.bom.AppellantAppeal" collection="false" name="Appellant Appeal"/>
+                    </initialization>
+                </extensionElements>
+                <variable id="node_14_var" name="Appellant Appeal" typeRef="user1.TestPublishADS_two.bom.AppellantAppeal"/>
+            </inputData>
+            <businessKnowledgeModel id="node_15" name="PLI Directorate Letter no 2512020LI dated 21082020">
+                <extensionElements>
+                    <properties xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <property name="ads.designer.bkKind"><![CDATA[decision]]></property>
+                    </properties>
+                </extensionElements>
+                <variable name="PLI Directorate Letter no 2512020LI dated 21082020" typeRef="java.lang.String"/>
+                <encapsulatedLogic typeRef="java.lang.String">
+                    <context>
+                        <contextEntry>
+                            <variable name="class"/>
+                            <literalExpression>
+                                <text>""</text>
+                            </literalExpression>
+                        </contextEntry>
+                        <contextEntry>
+                            <variable name="method signature"/>
+                            <literalExpression>
+                                <text>""</text>
+                            </literalExpression>
+                        </contextEntry>
+                    </context>
+                </encapsulatedLogic>
+            </businessKnowledgeModel>
+            <businessKnowledgeModel id="node_16" name="Appeal in PLIRPLI Death Claim cases SOP">
+                <extensionElements>
+                    <properties xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <property name="ads.designer.bkKind"><![CDATA[decision]]></property>
+                    </properties>
+                </extensionElements>
+                <variable name="Appeal in PLIRPLI Death Claim cases SOP" typeRef="java.lang.String"/>
+                <encapsulatedLogic typeRef="java.lang.String">
+                    <context>
+                        <contextEntry>
+                            <variable name="class"/>
+                            <literalExpression>
+                                <text>""</text>
+                            </literalExpression>
+                        </contextEntry>
+                        <contextEntry>
+                            <variable name="method signature"/>
+                            <literalExpression>
+                                <text>""</text>
+                            </literalExpression>
+                        </contextEntry>
+                    </context>
+                </encapsulatedLogic>
+            </businessKnowledgeModel>
+        </definitions>
+    </definition>
+</com.ibm.rules.studio.model.decisionmodel:DecisionModel>

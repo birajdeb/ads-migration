@@ -1,0 +1,229 @@
+
+# user1.TestPublishADS_two.bom.AppealOrder
+user1.TestPublishADS_two.bom.AppealOrder#concept.label = Appeal Order
+user1.TestPublishADS_two.bom.AppealOrder.AppealOrder(boolean,java.lang.String)#phrase.navigation = a new {Appeal Order} where {0, Decision} {1, Reasoning}
+user1.TestPublishADS_two.bom.AppealOrder.decision#phrase.action[0] = {this} gets Decision only if {Decision}
+user1.TestPublishADS_two.bom.AppealOrder.decision#phrase.action[1] = make it {Decision} that {this} is Decision
+user1.TestPublishADS_two.bom.AppealOrder.decision#phrase.action[1].deprecated = true
+user1.TestPublishADS_two.bom.AppealOrder.decision#phrase.navigation = {this} is Decision
+user1.TestPublishADS_two.bom.AppealOrder.decision#phrase.negative_predicate = {this} is not Decision
+user1.TestPublishADS_two.bom.AppealOrder.decision#phrase.negative_predicate_setter = {this} does not get Decision
+user1.TestPublishADS_two.bom.AppealOrder.decision#phrase.positive_predicate_setter = {this} gets Decision
+user1.TestPublishADS_two.bom.AppealOrder.reasoning#phrase.action = set the Reasoning of {this} to {Reasoning}
+user1.TestPublishADS_two.bom.AppealOrder.reasoning#phrase.clearer = clear the Reasoning of {this}
+user1.TestPublishADS_two.bom.AppealOrder.reasoning#phrase.navigation = {Reasoning} of {this}
+
+# user1.TestPublishADS_two.bom.AppealRegister1
+user1.TestPublishADS_two.bom.AppealRegister1#concept.label = Appeal Register 1
+user1.TestPublishADS_two.bom.AppealRegister1.AppealRegister1(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,double)#phrase.navigation = a new {Appeal Register 1} where {0, Date of Appellate Order} {1, Grounds of Appeal} {2, Sufficient Cause} {3, Date of Receipt} {4, Appellant Name} {5, Appellant Address} {6, Particulars of Dispatch of Appellate Order} {7, Date of Decision} {8, Days from Receipt}
+user1.TestPublishADS_two.bom.AppealRegister1.dateOfAppellateOrder#phrase.action = set the Date of Appellate Order of {this} to {Date of Appellate Order}
+user1.TestPublishADS_two.bom.AppealRegister1.dateOfAppellateOrder#phrase.clearer = clear the Date of Appellate Order of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.dateOfAppellateOrder#phrase.navigation = {Date of Appellate Order} of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.groundsOfAppeal#phrase.action = set the Grounds of Appeal of {this} to {Grounds of Appeal}
+user1.TestPublishADS_two.bom.AppealRegister1.groundsOfAppeal#phrase.clearer = clear the Grounds of Appeal of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.groundsOfAppeal#phrase.navigation = {Grounds of Appeal} of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.sufficientCause#phrase.action = set the Sufficient Cause of {this} to {Sufficient Cause}
+user1.TestPublishADS_two.bom.AppealRegister1.sufficientCause#phrase.clearer = clear the Sufficient Cause of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.sufficientCause#phrase.navigation = {Sufficient Cause} of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.dateOfReceipt#phrase.action = set the Date of Receipt of {this} to {Date of Receipt}
+user1.TestPublishADS_two.bom.AppealRegister1.dateOfReceipt#phrase.clearer = clear the Date of Receipt of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.dateOfReceipt#phrase.navigation = {Date of Receipt} of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.appellantName#phrase.action = set the Appellant Name of {this} to {Appellant Name}
+user1.TestPublishADS_two.bom.AppealRegister1.appellantName#phrase.clearer = clear the Appellant Name of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.appellantName#phrase.navigation = {Appellant Name} of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.appellantAddress#phrase.action = set the Appellant Address of {this} to {Appellant Address}
+user1.TestPublishADS_two.bom.AppealRegister1.appellantAddress#phrase.clearer = clear the Appellant Address of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.appellantAddress#phrase.navigation = {Appellant Address} of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.particularsOfDispatchOfAppellateOrder#phrase.action = set the Particulars of Dispatch of Appellate Order of {this} to {Particulars of Dispatch of Appellate Order}
+user1.TestPublishADS_two.bom.AppealRegister1.particularsOfDispatchOfAppellateOrder#phrase.clearer = clear the Particulars of Dispatch of Appellate Order of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.particularsOfDispatchOfAppellateOrder#phrase.navigation = {Particulars of Dispatch of Appellate Order} of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.dateOfDecision#phrase.action = set the Date of Decision of {this} to {Date of Decision}
+user1.TestPublishADS_two.bom.AppealRegister1.dateOfDecision#phrase.clearer = clear the Date of Decision of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.dateOfDecision#phrase.navigation = {Date of Decision} of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.daysFromReceipt#phrase.action = set the Days from Receipt of {this} to {Days from Receipt}
+user1.TestPublishADS_two.bom.AppealRegister1.daysFromReceipt#phrase.addition_setter = add {Days from Receipt} to the Days from Receipt of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.daysFromReceipt#phrase.navigation = {Days from Receipt} of {this}
+user1.TestPublishADS_two.bom.AppealRegister1.daysFromReceipt#phrase.subtraction_setter = subtract {Days from Receipt} from the Days from Receipt of {this}
+
+# user1.TestPublishADS_two.bom.AppellantAppeal
+user1.TestPublishADS_two.bom.AppellantAppeal#concept.label = Appellant Appeal
+user1.TestPublishADS_two.bom.AppellantAppeal.AppellantAppeal(java.lang.String,user1.TestPublishADS_two.bom.MannerOfSubmissionEnums,java.lang.String)#phrase.navigation = a new {Appellant Appeal} where {0, Grounds for Appeal} {1, Manner of Submission} {2, Relevant Documents}
+user1.TestPublishADS_two.bom.AppellantAppeal.groundsForAppeal#phrase.action = set the Grounds for Appeal of {this} to {Grounds for Appeal}
+user1.TestPublishADS_two.bom.AppellantAppeal.groundsForAppeal#phrase.clearer = clear the Grounds for Appeal of {this}
+user1.TestPublishADS_two.bom.AppellantAppeal.groundsForAppeal#phrase.navigation = {Grounds for Appeal} of {this}
+user1.TestPublishADS_two.bom.AppellantAppeal.mannerOfSubmission#phrase.action = set the Manner of Submission of {this} to {Manner of Submission}
+user1.TestPublishADS_two.bom.AppellantAppeal.mannerOfSubmission#phrase.clearer = clear the Manner of Submission of {this}
+user1.TestPublishADS_two.bom.AppellantAppeal.mannerOfSubmission#phrase.navigation = {Manner of Submission} of {this}
+user1.TestPublishADS_two.bom.AppellantAppeal.relevantDocuments#phrase.action = set the Relevant Documents of {this} to {Relevant Documents}
+user1.TestPublishADS_two.bom.AppellantAppeal.relevantDocuments#phrase.clearer = clear the Relevant Documents of {this}
+user1.TestPublishADS_two.bom.AppellantAppeal.relevantDocuments#phrase.navigation = {Relevant Documents} of {this}
+
+# user1.TestPublishADS_two.bom.Applicant
+user1.TestPublishADS_two.bom.Applicant#concept.label = Applicant
+user1.TestPublishADS_two.bom.Applicant.Applicant(user1.TestPublishADS_two.bom.GovernmentTypeEnums,boolean,boolean,boolean)#phrase.navigation = a new {Applicant} where {0, Government Type} {1, Federally Recognized Trival Government} {2, Eligible Facility Open To And Serves General Public} {3, Owns And Is Legally Responsible For Maintenance And Operation Of Eligible Facility}
+user1.TestPublishADS_two.bom.Applicant.governmentType#phrase.action = set the Government Type of {this} to {Government Type}
+user1.TestPublishADS_two.bom.Applicant.governmentType#phrase.clearer = clear the Government Type of {this}
+user1.TestPublishADS_two.bom.Applicant.governmentType#phrase.navigation = {Government Type} of {this}
+user1.TestPublishADS_two.bom.Applicant.federallyRecognizedTrivalGovernment#phrase.action[0] = {this} gets Federally Recognized Trival Government only if {Federally Recognized Trival Government}
+user1.TestPublishADS_two.bom.Applicant.federallyRecognizedTrivalGovernment#phrase.action[1] = make it {Federally Recognized Trival Government} that {this} is Federally Recognized Trival Government
+user1.TestPublishADS_two.bom.Applicant.federallyRecognizedTrivalGovernment#phrase.action[1].deprecated = true
+user1.TestPublishADS_two.bom.Applicant.federallyRecognizedTrivalGovernment#phrase.navigation = {this} is Federally Recognized Trival Government
+user1.TestPublishADS_two.bom.Applicant.federallyRecognizedTrivalGovernment#phrase.negative_predicate = {this} is not Federally Recognized Trival Government
+user1.TestPublishADS_two.bom.Applicant.federallyRecognizedTrivalGovernment#phrase.negative_predicate_setter = {this} does not get Federally Recognized Trival Government
+user1.TestPublishADS_two.bom.Applicant.federallyRecognizedTrivalGovernment#phrase.positive_predicate_setter = {this} gets Federally Recognized Trival Government
+user1.TestPublishADS_two.bom.Applicant.eligibleFacilityOpenToAndServesGeneralPublic#phrase.action[0] = {this} gets Eligible Facility Open To And Serves General Public only if {Eligible Facility Open To And Serves General Public}
+user1.TestPublishADS_two.bom.Applicant.eligibleFacilityOpenToAndServesGeneralPublic#phrase.action[1] = make it {Eligible Facility Open To And Serves General Public} that {this} is Eligible Facility Open To And Serves General Public
+user1.TestPublishADS_two.bom.Applicant.eligibleFacilityOpenToAndServesGeneralPublic#phrase.action[1].deprecated = true
+user1.TestPublishADS_two.bom.Applicant.eligibleFacilityOpenToAndServesGeneralPublic#phrase.navigation = {this} is Eligible Facility Open To And Serves General Public
+user1.TestPublishADS_two.bom.Applicant.eligibleFacilityOpenToAndServesGeneralPublic#phrase.negative_predicate = {this} is not Eligible Facility Open To And Serves General Public
+user1.TestPublishADS_two.bom.Applicant.eligibleFacilityOpenToAndServesGeneralPublic#phrase.negative_predicate_setter = {this} does not get Eligible Facility Open To And Serves General Public
+user1.TestPublishADS_two.bom.Applicant.eligibleFacilityOpenToAndServesGeneralPublic#phrase.positive_predicate_setter = {this} gets Eligible Facility Open To And Serves General Public
+user1.TestPublishADS_two.bom.Applicant.ownsAndIsLegallyResponsibleForMaintenanceAndOperationOfEligibleFacility#phrase.action[0] = {this} gets Owns And Is Legally Responsible For Maintenance And Operation Of Eligible Facility only if {Owns And Is Legally Responsible For Maintenance And Operation Of Eligible Facility}
+user1.TestPublishADS_two.bom.Applicant.ownsAndIsLegallyResponsibleForMaintenanceAndOperationOfEligibleFacility#phrase.action[1] = make it {Owns And Is Legally Responsible For Maintenance And Operation Of Eligible Facility} that {this} is Owns And Is Legally Responsible For Maintenance And Operation Of Eligible Facility
+user1.TestPublishADS_two.bom.Applicant.ownsAndIsLegallyResponsibleForMaintenanceAndOperationOfEligibleFacility#phrase.action[1].deprecated = true
+user1.TestPublishADS_two.bom.Applicant.ownsAndIsLegallyResponsibleForMaintenanceAndOperationOfEligibleFacility#phrase.navigation = {this} is Owns And Is Legally Responsible For Maintenance And Operation Of Eligible Facility
+user1.TestPublishADS_two.bom.Applicant.ownsAndIsLegallyResponsibleForMaintenanceAndOperationOfEligibleFacility#phrase.negative_predicate = {this} is not Owns And Is Legally Responsible For Maintenance And Operation Of Eligible Facility
+user1.TestPublishADS_two.bom.Applicant.ownsAndIsLegallyResponsibleForMaintenanceAndOperationOfEligibleFacility#phrase.negative_predicate_setter = {this} does not get Owns And Is Legally Responsible For Maintenance And Operation Of Eligible Facility
+user1.TestPublishADS_two.bom.Applicant.ownsAndIsLegallyResponsibleForMaintenanceAndOperationOfEligibleFacility#phrase.positive_predicate_setter = {this} gets Owns And Is Legally Responsible For Maintenance And Operation Of Eligible Facility
+
+# user1.TestPublishADS_two.bom.ApplicantEligibilityEnums
+user1.TestPublishADS_two.bom.ApplicantEligibilityEnums#concept.label = Applicant Eligibility
+user1.TestPublishADS_two.bom.ApplicantEligibilityEnums.eligible#instance.label = Eligible
+user1.TestPublishADS_two.bom.ApplicantEligibilityEnums.noteligible#instance.label = Not Eligible
+
+# user1.TestPublishADS_two.bom.ApprovingAuthorityEnums
+user1.TestPublishADS_two.bom.ApprovingAuthorityEnums#concept.label = Approving Authority
+user1.TestPublishADS_two.bom.ApprovingAuthorityEnums.assistantdirectorofheadoffice#instance.label = Assistant Director of Head Office
+user1.TestPublishADS_two.bom.ApprovingAuthorityEnums.chiefpostmaster#instance.label = Chief Postmaster
+user1.TestPublishADS_two.bom.ApprovingAuthorityEnums.deputychiefpostmaster#instance.label = Deputy Chief Postmaster
+user1.TestPublishADS_two.bom.ApprovingAuthorityEnums.deputydirectorofheadoffice#instance.label = Deputy Director of Head Office
+user1.TestPublishADS_two.bom.ApprovingAuthorityEnums.directorofgeneralpostoffice#instance.label = Director of General Post Office
+user1.TestPublishADS_two.bom.ApprovingAuthorityEnums.directorofheadquarters#instance.label = Director of Headquarters
+user1.TestPublishADS_two.bom.ApprovingAuthorityEnums.headofdivision#instance.label = Head of Division
+user1.TestPublishADS_two.bom.ApprovingAuthorityEnums.postmaster#instance.label = Postmaster
+user1.TestPublishADS_two.bom.ApprovingAuthorityEnums.regionaldirectorofpostalservices#instance.label = Regional Director of Postal Services
+user1.TestPublishADS_two.bom.ApprovingAuthorityEnums.seniorpostmaster#instance.label = Senior Postmaster
+
+# user1.TestPublishADS_two.bom.CauseOfDelay
+user1.TestPublishADS_two.bom.CauseOfDelay#concept.label = Cause of Delay
+user1.TestPublishADS_two.bom.CauseOfDelay.CauseOfDelay(boolean)#phrase.navigation = a new {Cause of Delay} where {0, Cause of Delay}
+user1.TestPublishADS_two.bom.CauseOfDelay.causeOfDelay#phrase.action[0] = {this} gets Cause of Delay only if {Cause of Delay}
+user1.TestPublishADS_two.bom.CauseOfDelay.causeOfDelay#phrase.action[1] = make it {Cause of Delay} that {this} is Cause of Delay
+user1.TestPublishADS_two.bom.CauseOfDelay.causeOfDelay#phrase.action[1].deprecated = true
+user1.TestPublishADS_two.bom.CauseOfDelay.causeOfDelay#phrase.navigation = {this} is Cause of Delay
+user1.TestPublishADS_two.bom.CauseOfDelay.causeOfDelay#phrase.negative_predicate = {this} is not Cause of Delay
+user1.TestPublishADS_two.bom.CauseOfDelay.causeOfDelay#phrase.negative_predicate_setter = {this} does not get Cause of Delay
+user1.TestPublishADS_two.bom.CauseOfDelay.causeOfDelay#phrase.positive_predicate_setter = {this} gets Cause of Delay
+
+# user1.TestPublishADS_two.bom.DeathClaimAcceptabilityEnums
+user1.TestPublishADS_two.bom.DeathClaimAcceptabilityEnums#concept.label = Death Claim Acceptability
+user1.TestPublishADS_two.bom.DeathClaimAcceptabilityEnums.accept#instance.label = Accept
+user1.TestPublishADS_two.bom.DeathClaimAcceptabilityEnums.notapplicable#instance.label = Not Applicable
+user1.TestPublishADS_two.bom.DeathClaimAcceptabilityEnums.reject#instance.label = Reject
+
+# user1.TestPublishADS_two.bom.GovernmentTypeEnums
+user1.TestPublishADS_two.bom.GovernmentTypeEnums#concept.label = Government Type
+user1.TestPublishADS_two.bom.GovernmentTypeEnums.local#instance.label = Local
+user1.TestPublishADS_two.bom.GovernmentTypeEnums.state#instance.label = State
+user1.TestPublishADS_two.bom.GovernmentTypeEnums.territorial#instance.label = Territorial
+user1.TestPublishADS_two.bom.GovernmentTypeEnums.tribal#instance.label = Tribal
+
+# user1.TestPublishADS_two.bom.LocalGovernmentAcceptabilityEnums
+user1.TestPublishADS_two.bom.LocalGovernmentAcceptabilityEnums#concept.label = Local Government Acceptability
+user1.TestPublishADS_two.bom.LocalGovernmentAcceptabilityEnums.acceptable#instance.label = Acceptable
+user1.TestPublishADS_two.bom.LocalGovernmentAcceptabilityEnums.notacceptable#instance.label = Not Acceptable
+
+# user1.TestPublishADS_two.bom.Location
+user1.TestPublishADS_two.bom.Location#concept.label = Location
+user1.TestPublishADS_two.bom.Location.Location(java.lang.String,java.lang.String)#phrase.navigation = a new {Location} where {0, State or Territory} {1, Local Government Type}
+user1.TestPublishADS_two.bom.Location.stateOrTerritory#phrase.action = set the State or Territory of {this} to {State or Territory}
+user1.TestPublishADS_two.bom.Location.stateOrTerritory#phrase.clearer = clear the State or Territory of {this}
+user1.TestPublishADS_two.bom.Location.stateOrTerritory#phrase.navigation = {State or Territory} of {this}
+user1.TestPublishADS_two.bom.Location.localGovernmentType#phrase.action = set the Local Government Type of {this} to {Local Government Type}
+user1.TestPublishADS_two.bom.Location.localGovernmentType#phrase.clearer = clear the Local Government Type of {this}
+user1.TestPublishADS_two.bom.Location.localGovernmentType#phrase.navigation = {Local Government Type} of {this}
+
+# user1.TestPublishADS_two.bom.MannerOfSubmissionEnums
+user1.TestPublishADS_two.bom.MannerOfSubmissionEnums#concept.label = Manner of Submission
+user1.TestPublishADS_two.bom.MannerOfSubmissionEnums.centralprocessingcenter#instance.label = Central Processing Center
+user1.TestPublishADS_two.bom.MannerOfSubmissionEnums.email#instance.label = Email
+user1.TestPublishADS_two.bom.MannerOfSubmissionEnums.inperson#instance.label = In Person
+user1.TestPublishADS_two.bom.MannerOfSubmissionEnums.post#instance.label = Post
+
+# user1.TestPublishADS_two.bom.PLIRPLIDeathClaim
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim#concept.label = PLI/RPLI Death Claim
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.PLIRPLIDeathClaim(double,boolean,user1.TestPublishADS_two.bom.ApprovingAuthorityEnums,java.lang.String,java.lang.String,boolean)#phrase.navigation = a new {PLI/RPLI Death Claim} where {0, Lakhs Amount} {1, Investigation Involved} {2, Approving Authority} {3, Claimant} {4, Appellate Authority} {5, Fit for Approval}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.lakhsAmount#phrase.action = set the Lakhs Amount of {this} to {Lakhs Amount}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.lakhsAmount#phrase.addition_setter = add {Lakhs Amount} to the Lakhs Amount of {this}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.lakhsAmount#phrase.navigation = {Lakhs Amount} of {this}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.lakhsAmount#phrase.subtraction_setter = subtract {Lakhs Amount} from the Lakhs Amount of {this}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.investigationInvolved#phrase.action[0] = {this} gets Investigation Involved only if {Investigation Involved}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.investigationInvolved#phrase.action[1] = make it {Investigation Involved} that {this} is Investigation Involved
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.investigationInvolved#phrase.action[1].deprecated = true
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.investigationInvolved#phrase.navigation = {this} is Investigation Involved
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.investigationInvolved#phrase.negative_predicate = {this} is not Investigation Involved
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.investigationInvolved#phrase.negative_predicate_setter = {this} does not get Investigation Involved
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.investigationInvolved#phrase.positive_predicate_setter = {this} gets Investigation Involved
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.approvingAuthority#phrase.action = set the Approving Authority of {this} to {Approving Authority}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.approvingAuthority#phrase.clearer = clear the Approving Authority of {this}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.approvingAuthority#phrase.navigation = {Approving Authority} of {this}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.claimant#phrase.action = set the Claimant of {this} to {Claimant}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.claimant#phrase.clearer = clear the Claimant of {this}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.claimant#phrase.navigation = {Claimant} of {this}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.appellateAuthority#phrase.action = set the Appellate Authority of {this} to {Appellate Authority}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.appellateAuthority#phrase.clearer = clear the Appellate Authority of {this}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.appellateAuthority#phrase.navigation = {Appellate Authority} of {this}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.fitForApproval#phrase.action[0] = {this} gets Fit for Approval only if {Fit for Approval}
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.fitForApproval#phrase.action[1] = make it {Fit for Approval} that {this} is Fit for Approval
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.fitForApproval#phrase.action[1].deprecated = true
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.fitForApproval#phrase.navigation = {this} is Fit for Approval
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.fitForApproval#phrase.negative_predicate = {this} is not Fit for Approval
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.fitForApproval#phrase.negative_predicate_setter = {this} does not get Fit for Approval
+user1.TestPublishADS_two.bom.PLIRPLIDeathClaim.fitForApproval#phrase.positive_predicate_setter = {this} gets Fit for Approval
+
+# user1.TestPublishADS_two.bom.RejectionLetter
+user1.TestPublishADS_two.bom.RejectionLetter#concept.label = Rejection Letter
+user1.TestPublishADS_two.bom.RejectionLetter.RejectionLetter(java.lang.String,java.lang.String,double,java.lang.String,java.lang.String)#phrase.navigation = a new {Rejection Letter} where {0, Designation of the Appellate Authority} {1, Postal Address} {2, Days from Receipt} {3, Email ID} {4, Appeal Statement}
+user1.TestPublishADS_two.bom.RejectionLetter.designationOfTheAppellateAuthority#phrase.action = set the Designation of the Appellate Authority of {this} to {Designation of the Appellate Authority}
+user1.TestPublishADS_two.bom.RejectionLetter.designationOfTheAppellateAuthority#phrase.clearer = clear the Designation of the Appellate Authority of {this}
+user1.TestPublishADS_two.bom.RejectionLetter.designationOfTheAppellateAuthority#phrase.navigation = {Designation of the Appellate Authority} of {this}
+user1.TestPublishADS_two.bom.RejectionLetter.postalAddress#phrase.action = set the Postal Address of {this} to {Postal Address}
+user1.TestPublishADS_two.bom.RejectionLetter.postalAddress#phrase.clearer = clear the Postal Address of {this}
+user1.TestPublishADS_two.bom.RejectionLetter.postalAddress#phrase.navigation = {Postal Address} of {this}
+user1.TestPublishADS_two.bom.RejectionLetter.daysFromReceipt#phrase.action = set the Days from Receipt of {this} to {Days from Receipt}
+user1.TestPublishADS_two.bom.RejectionLetter.daysFromReceipt#phrase.addition_setter = add {Days from Receipt} to the Days from Receipt of {this}
+user1.TestPublishADS_two.bom.RejectionLetter.daysFromReceipt#phrase.navigation = {Days from Receipt} of {this}
+user1.TestPublishADS_two.bom.RejectionLetter.daysFromReceipt#phrase.subtraction_setter = subtract {Days from Receipt} from the Days from Receipt of {this}
+user1.TestPublishADS_two.bom.RejectionLetter.emailID#phrase.action = set the Email ID of {this} to {Email ID}
+user1.TestPublishADS_two.bom.RejectionLetter.emailID#phrase.clearer = clear the Email ID of {this}
+user1.TestPublishADS_two.bom.RejectionLetter.emailID#phrase.navigation = {Email ID} of {this}
+user1.TestPublishADS_two.bom.RejectionLetter.appealStatement#phrase.action = set the Appeal Statement of {this} to {Appeal Statement}
+user1.TestPublishADS_two.bom.RejectionLetter.appealStatement#phrase.clearer = clear the Appeal Statement of {this}
+user1.TestPublishADS_two.bom.RejectionLetter.appealStatement#phrase.navigation = {Appeal Statement} of {this}
+
+# user1.TestPublishADS_two.bom.TerritorialGovernmentAcceptabilityEnums
+user1.TestPublishADS_two.bom.TerritorialGovernmentAcceptabilityEnums#concept.label = Territorial Government Acceptability
+user1.TestPublishADS_two.bom.TerritorialGovernmentAcceptabilityEnums.acceptable#instance.label = Acceptable
+user1.TestPublishADS_two.bom.TerritorialGovernmentAcceptabilityEnums.notacceptable#instance.label = Not Acceptable
+
+# user1.TestPublishADS_two.bom.TribalGovernmentAcceptabilityEnums
+user1.TestPublishADS_two.bom.TribalGovernmentAcceptabilityEnums#concept.label = Tribal Government Acceptability
+user1.TestPublishADS_two.bom.TribalGovernmentAcceptabilityEnums.acceptable#instance.label = Acceptable
+user1.TestPublishADS_two.bom.TribalGovernmentAcceptabilityEnums.notacceptable#instance.label = Not Acceptable
+
+# user1.TestPublishADS_two.bom.Tribe
+user1.TestPublishADS_two.bom.Tribe#concept.label = Tribe
+user1.TestPublishADS_two.bom.Tribe.Tribe(java.lang.String,boolean,java.lang.String)#phrase.navigation = a new {Tribe} where {0, Tribe Type} {1, Is State Recognized Tribe} {2, Tribal Nation}
+user1.TestPublishADS_two.bom.Tribe.tribeType#phrase.action = set the Tribe Type of {this} to {Tribe Type}
+user1.TestPublishADS_two.bom.Tribe.tribeType#phrase.clearer = clear the Tribe Type of {this}
+user1.TestPublishADS_two.bom.Tribe.tribeType#phrase.navigation = {Tribe Type} of {this}
+user1.TestPublishADS_two.bom.Tribe.isStateRecognizedTribe#phrase.action[0] = {this} gets Is State Recognized Tribe only if {Is State Recognized Tribe}
+user1.TestPublishADS_two.bom.Tribe.isStateRecognizedTribe#phrase.action[1] = make it {Is State Recognized Tribe} that {this} is Is State Recognized Tribe
+user1.TestPublishADS_two.bom.Tribe.isStateRecognizedTribe#phrase.action[1].deprecated = true
+user1.TestPublishADS_two.bom.Tribe.isStateRecognizedTribe#phrase.navigation = {this} is Is State Recognized Tribe
+user1.TestPublishADS_two.bom.Tribe.isStateRecognizedTribe#phrase.negative_predicate = {this} is not Is State Recognized Tribe
+user1.TestPublishADS_two.bom.Tribe.isStateRecognizedTribe#phrase.negative_predicate_setter = {this} does not get Is State Recognized Tribe
+user1.TestPublishADS_two.bom.Tribe.isStateRecognizedTribe#phrase.positive_predicate_setter = {this} gets Is State Recognized Tribe
+user1.TestPublishADS_two.bom.Tribe.tribalNation#phrase.action = set the Tribal Nation of {this} to {Tribal Nation}
+user1.TestPublishADS_two.bom.Tribe.tribalNation#phrase.clearer = clear the Tribal Nation of {this}
+user1.TestPublishADS_two.bom.Tribe.tribalNation#phrase.navigation = {Tribal Nation} of {this}
