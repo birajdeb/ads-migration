@@ -1,0 +1,452 @@
+
+package user1.TestPublishADS_two.bom;
+
+
+class AppealOrder
+        property ads.typeId "1"
+        property com.fasterxml.jackson.annotation.JsonTypeName "AppealOrder"
+        #de.generated
+{
+    boolean decision
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "decision"
+                #update;
+    string reasoning
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "reasoning"
+                #update;
+    AppealOrder(boolean decision, string reasoning)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    AppealOrder()
+                #dataio.default;
+}
+
+class AppealRegister1
+        property ads.typeId "2"
+        property com.fasterxml.jackson.annotation.JsonTypeName "AppealRegister1"
+        #de.generated
+{
+    string appellantAddress
+                property ads.attributeId "6"
+                property com.fasterxml.jackson.annotation.JsonProperty "appellantAddress"
+                #update;
+    string appellantName
+                property ads.attributeId "5"
+                property com.fasterxml.jackson.annotation.JsonProperty "appellantName"
+                #update;
+    string dateOfAppellateOrder
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "dateOfAppellateOrder"
+                #update;
+    string dateOfDecision
+                property ads.attributeId "8"
+                property com.fasterxml.jackson.annotation.JsonProperty "dateOfDecision"
+                #update;
+    string dateOfReceipt
+                property ads.attributeId "4"
+                property com.fasterxml.jackson.annotation.JsonProperty "dateOfReceipt"
+                #update;
+    double daysFromReceipt
+                property ads.attributeId "9"
+                property com.fasterxml.jackson.annotation.JsonProperty "daysFromReceipt"
+                #update;
+    string groundsOfAppeal
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "groundsOfAppeal"
+                #update;
+    string particularsOfDispatchOfAppellateOrder
+                property ads.attributeId "7"
+                property com.fasterxml.jackson.annotation.JsonProperty "particularsOfDispatchOfAppellateOrder"
+                #update;
+    string sufficientCause
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "sufficientCause"
+                #update;
+    AppealRegister1(string appellantAddress, 
+        string appellantName, 
+        string dateOfAppellateOrder, 
+        string dateOfDecision, 
+        string dateOfReceipt, 
+        double daysFromReceipt, 
+        string groundsOfAppeal, 
+        string particularsOfDispatchOfAppellateOrder, 
+        string sufficientCause)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    AppealRegister1()
+                #dataio.default;
+}
+
+class AppellantAppeal
+        property ads.typeId "3"
+        property com.fasterxml.jackson.annotation.JsonTypeName "AppellantAppeal"
+        #de.generated
+{
+    string groundsForAppeal
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "groundsForAppeal"
+                #update;
+    user1.TestPublishADS_two.bom.MannerOfSubmissionEnums mannerOfSubmission
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "mannerOfSubmission"
+                #update;
+    string relevantDocuments
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "relevantDocuments"
+                #update;
+    AppellantAppeal(string groundsForAppeal, user1.TestPublishADS_two.bom.MannerOfSubmissionEnums mannerOfSubmission, string relevantDocuments)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    AppellantAppeal()
+                #dataio.default;
+}
+
+class Applicant
+        property ads.typeId "4"
+        property com.fasterxml.jackson.annotation.JsonTypeName "Applicant"
+        #de.generated
+{
+    boolean eligibleFacilityOpenToAndServesGeneralPublic
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "eligibleFacilityOpenToAndServesGeneralPublic"
+                #update;
+    boolean federallyRecognizedTrivalGovernment
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "federallyRecognizedTrivalGovernment"
+                #update;
+    user1.TestPublishADS_two.bom.GovernmentTypeEnums governmentType
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "governmentType"
+                #update;
+    boolean ownsAndIsLegallyResponsibleForMaintenanceAndOperationOfEligibleFacility
+                property ads.attributeId "4"
+                property com.fasterxml.jackson.annotation.JsonProperty "ownsAndIsLegallyResponsibleForMaintenanceAndOperationOfEligibleFacility"
+                #update;
+    Applicant(boolean eligibleFacilityOpenToAndServesGeneralPublic, 
+        boolean federallyRecognizedTrivalGovernment, 
+        user1.TestPublishADS_two.bom.GovernmentTypeEnums governmentType, 
+        boolean ownsAndIsLegallyResponsibleForMaintenanceAndOperationOfEligibleFacility)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    Applicant()
+                #dataio.default;
+}
+
+class ApplicantEligibilityEnums
+        extends java.lang.Enum
+        property ads.typeId "10"
+        property com.fasterxml.jackson.annotation.JsonTypeName "ApplicantEligibilityEnums"
+        #de.generated
+{
+    domain {static eligible, static noteligible}
+    static final readonly user1.TestPublishADS_two.bom.ApplicantEligibilityEnums eligible
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "Eligible";
+    static final readonly user1.TestPublishADS_two.bom.ApplicantEligibilityEnums noteligible
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "Not Eligible";
+}
+
+class ApprovingAuthorityEnums
+        extends java.lang.Enum
+        property ads.typeId "11"
+        property com.fasterxml.jackson.annotation.JsonTypeName "ApprovingAuthorityEnums"
+        #de.generated
+{
+    domain 
+    {
+        static postmaster,
+        static seniorpostmaster,
+        static deputychiefpostmaster,
+        static assistantdirectorofheadoffice,
+        static headofdivision,
+        static chiefpostmaster,
+        static deputydirectorofheadoffice,
+        static directorofgeneralpostoffice,
+        static regionaldirectorofpostalservices,
+        static directorofheadquarters
+    }
+    static final readonly user1.TestPublishADS_two.bom.ApprovingAuthorityEnums assistantdirectorofheadoffice
+                property ads.attributeId "4"
+                property com.fasterxml.jackson.annotation.JsonProperty "Assistant Director of Head Office";
+    static final readonly user1.TestPublishADS_two.bom.ApprovingAuthorityEnums chiefpostmaster
+                property ads.attributeId "6"
+                property com.fasterxml.jackson.annotation.JsonProperty "Chief Postmaster";
+    static final readonly user1.TestPublishADS_two.bom.ApprovingAuthorityEnums deputychiefpostmaster
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "Deputy Chief Postmaster";
+    static final readonly user1.TestPublishADS_two.bom.ApprovingAuthorityEnums deputydirectorofheadoffice
+                property ads.attributeId "7"
+                property com.fasterxml.jackson.annotation.JsonProperty "Deputy Director of Head Office";
+    static final readonly user1.TestPublishADS_two.bom.ApprovingAuthorityEnums directorofgeneralpostoffice
+                property ads.attributeId "8"
+                property com.fasterxml.jackson.annotation.JsonProperty "Director of General Post Office";
+    static final readonly user1.TestPublishADS_two.bom.ApprovingAuthorityEnums directorofheadquarters
+                property ads.attributeId "10"
+                property com.fasterxml.jackson.annotation.JsonProperty "Director of Headquarters";
+    static final readonly user1.TestPublishADS_two.bom.ApprovingAuthorityEnums headofdivision
+                property ads.attributeId "5"
+                property com.fasterxml.jackson.annotation.JsonProperty "Head of Division";
+    static final readonly user1.TestPublishADS_two.bom.ApprovingAuthorityEnums postmaster
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "Postmaster";
+    static final readonly user1.TestPublishADS_two.bom.ApprovingAuthorityEnums regionaldirectorofpostalservices
+                property ads.attributeId "9"
+                property com.fasterxml.jackson.annotation.JsonProperty "Regional Director of Postal Services";
+    static final readonly user1.TestPublishADS_two.bom.ApprovingAuthorityEnums seniorpostmaster
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "Senior Postmaster";
+}
+
+class CauseOfDelay
+        property ads.typeId "5"
+        property com.fasterxml.jackson.annotation.JsonTypeName "CauseOfDelay"
+        #de.generated
+{
+    boolean causeOfDelay
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "causeOfDelay"
+                #update;
+    CauseOfDelay(boolean causeOfDelay)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    CauseOfDelay()
+                #dataio.default;
+}
+
+class DeathClaimAcceptabilityEnums
+        extends java.lang.Enum
+        property ads.typeId "12"
+        property com.fasterxml.jackson.annotation.JsonTypeName "DeathClaimAcceptabilityEnums"
+        #de.generated
+{
+    domain {static accept, static reject, static notapplicable}
+    static final readonly user1.TestPublishADS_two.bom.DeathClaimAcceptabilityEnums accept
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "Accept";
+    static final readonly user1.TestPublishADS_two.bom.DeathClaimAcceptabilityEnums notapplicable
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "Not Applicable";
+    static final readonly user1.TestPublishADS_two.bom.DeathClaimAcceptabilityEnums reject
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "Reject";
+}
+
+class GovernmentTypeEnums
+        extends java.lang.Enum
+        property ads.typeId "17"
+        property com.fasterxml.jackson.annotation.JsonTypeName "GovernmentTypeEnums"
+        #de.generated
+{
+    domain {static state, static territorial, static tribal, static local}
+    static final readonly user1.TestPublishADS_two.bom.GovernmentTypeEnums local
+                property ads.attributeId "4"
+                property com.fasterxml.jackson.annotation.JsonProperty "Local";
+    static final readonly user1.TestPublishADS_two.bom.GovernmentTypeEnums state
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "State";
+    static final readonly user1.TestPublishADS_two.bom.GovernmentTypeEnums territorial
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "Territorial";
+    static final readonly user1.TestPublishADS_two.bom.GovernmentTypeEnums tribal
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "Tribal";
+}
+
+class LocalGovernmentAcceptabilityEnums
+        extends java.lang.Enum
+        property ads.typeId "13"
+        property com.fasterxml.jackson.annotation.JsonTypeName "LocalGovernmentAcceptabilityEnums"
+        #de.generated
+{
+    domain {static acceptable, static notacceptable}
+    static final readonly user1.TestPublishADS_two.bom.LocalGovernmentAcceptabilityEnums acceptable
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "Acceptable";
+    static final readonly user1.TestPublishADS_two.bom.LocalGovernmentAcceptabilityEnums notacceptable
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "Not Acceptable";
+}
+
+class Location
+        property ads.typeId "6"
+        property com.fasterxml.jackson.annotation.JsonTypeName "Location"
+        #de.generated
+{
+    string localGovernmentType
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "localGovernmentType"
+                #update;
+    string stateOrTerritory
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "stateOrTerritory"
+                #update;
+    Location(string localGovernmentType, string stateOrTerritory)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    Location()
+                #dataio.default;
+}
+
+class MannerOfSubmissionEnums
+        extends java.lang.Enum
+        property ads.typeId "14"
+        property com.fasterxml.jackson.annotation.JsonTypeName "MannerOfSubmissionEnums"
+        #de.generated
+{
+    domain {static inperson, static email, static post, static centralprocessingcenter}
+    static final readonly user1.TestPublishADS_two.bom.MannerOfSubmissionEnums centralprocessingcenter
+                property ads.attributeId "4"
+                property com.fasterxml.jackson.annotation.JsonProperty "Central Processing Center";
+    static final readonly user1.TestPublishADS_two.bom.MannerOfSubmissionEnums email
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "Email";
+    static final readonly user1.TestPublishADS_two.bom.MannerOfSubmissionEnums inperson
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "In Person";
+    static final readonly user1.TestPublishADS_two.bom.MannerOfSubmissionEnums post
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "Post";
+}
+
+class PLIRPLIDeathClaim
+        property ads.typeId "7"
+        property com.fasterxml.jackson.annotation.JsonTypeName "PLIRPLIDeathClaim"
+        #de.generated
+{
+    string appellateAuthority
+                property ads.attributeId "5"
+                property com.fasterxml.jackson.annotation.JsonProperty "appellateAuthority"
+                #update;
+    user1.TestPublishADS_two.bom.ApprovingAuthorityEnums approvingAuthority
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "approvingAuthority"
+                #update;
+    string claimant
+                property ads.attributeId "4"
+                property com.fasterxml.jackson.annotation.JsonProperty "claimant"
+                #update;
+    boolean fitForApproval
+                property ads.attributeId "6"
+                property com.fasterxml.jackson.annotation.JsonProperty "fitForApproval"
+                #update;
+    boolean investigationInvolved
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "investigationInvolved"
+                #update;
+    double lakhsAmount
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "lakhsAmount"
+                #update;
+    PLIRPLIDeathClaim(string appellateAuthority, user1.TestPublishADS_two.bom.ApprovingAuthorityEnums approvingAuthority, string claimant, boolean fitForApproval, boolean investigationInvolved, double lakhsAmount)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    PLIRPLIDeathClaim()
+                #dataio.default;
+}
+
+class RejectionLetter
+        property ads.typeId "8"
+        property com.fasterxml.jackson.annotation.JsonTypeName "RejectionLetter"
+        #de.generated
+{
+    string appealStatement
+                property ads.attributeId "5"
+                property com.fasterxml.jackson.annotation.JsonProperty "appealStatement"
+                #update;
+    double daysFromReceipt
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "daysFromReceipt"
+                #update;
+    string designationOfTheAppellateAuthority
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "designationOfTheAppellateAuthority"
+                #update;
+    string emailID
+                property ads.attributeId "4"
+                property com.fasterxml.jackson.annotation.JsonProperty "emailID"
+                #update;
+    string postalAddress
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "postalAddress"
+                #update;
+    RejectionLetter(string appealStatement, double daysFromReceipt, string designationOfTheAppellateAuthority, string emailID, string postalAddress)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    RejectionLetter()
+                #dataio.default;
+}
+
+class TerritorialGovernmentAcceptabilityEnums
+        extends java.lang.Enum
+        property ads.typeId "15"
+        property com.fasterxml.jackson.annotation.JsonTypeName "TerritorialGovernmentAcceptabilityEnums"
+        #de.generated
+{
+    domain {static acceptable, static notacceptable}
+    static final readonly user1.TestPublishADS_two.bom.TerritorialGovernmentAcceptabilityEnums acceptable
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "Acceptable";
+    static final readonly user1.TestPublishADS_two.bom.TerritorialGovernmentAcceptabilityEnums notacceptable
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "Not Acceptable";
+}
+
+class TribalGovernmentAcceptabilityEnums
+        extends java.lang.Enum
+        property ads.typeId "16"
+        property com.fasterxml.jackson.annotation.JsonTypeName "TribalGovernmentAcceptabilityEnums"
+        #de.generated
+{
+    domain {static acceptable, static notacceptable}
+    static final readonly user1.TestPublishADS_two.bom.TribalGovernmentAcceptabilityEnums acceptable
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "Acceptable";
+    static final readonly user1.TestPublishADS_two.bom.TribalGovernmentAcceptabilityEnums notacceptable
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "Not Acceptable";
+}
+
+class Tribe
+        property ads.typeId "9"
+        property com.fasterxml.jackson.annotation.JsonTypeName "Tribe"
+        #de.generated
+{
+    boolean isStateRecognizedTribe
+                property ads.attributeId "2"
+                property com.fasterxml.jackson.annotation.JsonProperty "isStateRecognizedTribe"
+                #update;
+    string tribalNation
+                property ads.attributeId "3"
+                property com.fasterxml.jackson.annotation.JsonProperty "tribalNation"
+                #update;
+    string tribeType
+                property ads.attributeId "1"
+                property com.fasterxml.jackson.annotation.JsonProperty "tribeType"
+                #update;
+    Tribe(boolean isStateRecognizedTribe, string tribalNation, string tribeType)
+                #autoExpand
+                #beanConstructor
+                property groups "BALA"
+                #prototype;
+    Tribe()
+                #dataio.default;
+}
+

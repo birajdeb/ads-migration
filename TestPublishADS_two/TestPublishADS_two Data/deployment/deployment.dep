@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.ibm.rules.studio.model.decisionservice:Deployment xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:com.ibm.rules.studio.model.decisionservice="http://com.ibm.rules.studio/model/decisionservice.ecore" ruleAppName="user1.TestPublishADS_two:testPublishADS_twoData" ruleAppVersion="LATEST-SNAPSHOT" packageName="user1.TestPublishADS_two.bom" managingXom="true">
+  <name>TestPublishADS_two_Data</name>
+  <uuid>79cd0d87-7f99-4c9b-acdf-42c7b78c49ef</uuid>
+  <locales>en_US</locales>
+</com.ibm.rules.studio.model.decisionservice:Deployment>

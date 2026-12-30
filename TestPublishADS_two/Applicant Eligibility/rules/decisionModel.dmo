@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<com.ibm.rules.studio.model.decisionmodel:DecisionModel xmlns:com.ibm.rules.studio.model.decisionmodel="http://com.ibm.rules.studio/model/decisionmodel.ecore" xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0">
+    <name>decisionModel</name>
+    <uuid>2a56d0d6-6e29-4bc6-8edd-fc802a809ba0</uuid>
+    <locale>en_US</locale>
+    <definition>
+        <definitions id="decisions" name="Applicant Eligibility" namespace="" xmlns="http://www.omg.org/spec/DMN/20180521/MODEL/">
+            <extensionElements>
+                <locale id="en_US" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd"/>
+            </extensionElements>
+            <decision id="node_1" name="Territorial Government Acceptability">
+                <description/>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="user1.TestPublishADS_two.bom.Location" collection="false" name="Location"/>
+                        <output bomType="user1.TestPublishADS_two.bom.TerritorialGovernmentAcceptabilityEnums" collection="false" name="Territorial Government Acceptability"/>
+                        <rule defaultRule="false" href="node_1/Territorial%20Government%20Acceptability.dmt" kind="DecisionTable" name="Territorial Government Acceptability"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_1_ii" name="Territorial Government Acceptability" typeRef="user1.TestPublishADS_two.bom.TerritorialGovernmentAcceptabilityEnums"/>
+                <informationRequirement>
+                    <requiredInput href="#node_6"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_2" name="Tribal Government Acceptability">
+                <description/>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="user1.TestPublishADS_two.bom.Applicant" collection="false" name="Applicant"/>
+                        <input bomType="user1.TestPublishADS_two.bom.Tribe" collection="false" name="Tribe"/>
+                        <output bomType="user1.TestPublishADS_two.bom.TribalGovernmentAcceptabilityEnums" collection="false" name="Tribal Government Acceptability"/>
+                        <rule defaultRule="false" href="node_2/Tribal%20Government%20Acceptability.dmt" kind="DecisionTable" name="Tribal Government Acceptability"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_2_ii" name="Tribal Government Acceptability" typeRef="user1.TestPublishADS_two.bom.TribalGovernmentAcceptabilityEnums"/>
+                <informationRequirement>
+                    <requiredInput href="#node_5"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_7"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_3" name="Local Government Acceptability">
+                <description/>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="user1.TestPublishADS_two.bom.Applicant" collection="false" name="Applicant"/>
+                        <input bomType="user1.TestPublishADS_two.bom.Location" collection="false" name="Location"/>
+                        <output bomType="user1.TestPublishADS_two.bom.LocalGovernmentAcceptabilityEnums" collection="false" name="Local Government Acceptability"/>
+                        <rule defaultRule="false" href="node_3/Local%20Government%20Acceptability.dmt" kind="DecisionTable" name="Local Government Acceptability"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_3_ii" name="Local Government Acceptability" typeRef="user1.TestPublishADS_two.bom.LocalGovernmentAcceptabilityEnums"/>
+                <informationRequirement>
+                    <requiredInput href="#node_5"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_6"/>
+                </informationRequirement>
+            </decision>
+            <decision id="node_4" name="Applicant Eligibility">
+                <description/>
+                <extensionElements>
+                    <ruleset conflictResolution="sequence" xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <input bomType="user1.TestPublishADS_two.bom.TerritorialGovernmentAcceptabilityEnums" collection="false" name="Territorial Government Acceptability"/>
+                        <input bomType="user1.TestPublishADS_two.bom.TribalGovernmentAcceptabilityEnums" collection="false" name="Tribal Government Acceptability"/>
+                        <input bomType="user1.TestPublishADS_two.bom.LocalGovernmentAcceptabilityEnums" collection="false" name="Local Government Acceptability"/>
+                        <input bomType="user1.TestPublishADS_two.bom.Applicant" collection="false" name="Applicant"/>
+                        <output bomType="user1.TestPublishADS_two.bom.ApplicantEligibilityEnums" collection="false" name="Applicant Eligibility"/>
+                        <rule defaultRule="false" href="node_4/Applicant%20Eligibility.dmt" kind="DecisionTable" name="Applicant Eligibility"/>
+                    </ruleset>
+                </extensionElements>
+                <variable id="node_4_ii" name="Applicant Eligibility" typeRef="user1.TestPublishADS_two.bom.ApplicantEligibilityEnums"/>
+                <informationRequirement>
+                    <requiredInput href="#node_1"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_2"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_3"/>
+                </informationRequirement>
+                <informationRequirement>
+                    <requiredInput href="#node_5"/>
+                </informationRequirement>
+                <knowledgeRequirement>
+                    <requiredKnowledge href="#node_8"/>
+                </knowledgeRequirement>
+            </decision>
+            <inputData id="node_5" name="Applicant">
+                <description/>
+                <extensionElements>
+                    <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <output bomType="user1.TestPublishADS_two.bom.Applicant" collection="false" name="Applicant"/>
+                    </initialization>
+                </extensionElements>
+                <variable id="node_5_var" name="Applicant" typeRef="user1.TestPublishADS_two.bom.Applicant"/>
+            </inputData>
+            <inputData id="node_6" name="Location">
+                <description/>
+                <extensionElements>
+                    <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <output bomType="user1.TestPublishADS_two.bom.Location" collection="false" name="Location"/>
+                    </initialization>
+                </extensionElements>
+                <variable id="node_6_var" name="Location" typeRef="user1.TestPublishADS_two.bom.Location"/>
+            </inputData>
+            <inputData id="node_7" name="Tribe">
+                <description/>
+                <extensionElements>
+                    <initialization xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <output bomType="user1.TestPublishADS_two.bom.Tribe" collection="false" name="Tribe"/>
+                    </initialization>
+                </extensionElements>
+                <variable id="node_7_var" name="Tribe" typeRef="user1.TestPublishADS_two.bom.Tribe"/>
+            </inputData>
+            <businessKnowledgeModel id="node_8" name="FEMA Public Assistance Program and Policy Guide v5 Ch 3">
+                <extensionElements>
+                    <properties xmlns="http://www.ibm.com/spec/ODM/dmn.xsd">
+                        <property name="ads.designer.bkKind"><![CDATA[decision]]></property>
+                    </properties>
+                </extensionElements>
+                <variable name="FEMA Public Assistance Program and Policy Guide v5 Ch 3" typeRef="java.lang.String"/>
+                <encapsulatedLogic typeRef="java.lang.String">
+                    <context>
+                        <contextEntry>
+                            <variable name="class"/>
+                            <literalExpression>
+                                <text>""</text>
+                            </literalExpression>
+                        </contextEntry>
+                        <contextEntry>
+                            <variable name="method signature"/>
+                            <literalExpression>
+                                <text>""</text>
+                            </literalExpression>
+                        </contextEntry>
+                    </context>
+                </encapsulatedLogic>
+            </businessKnowledgeModel>
+        </definitions>
+    </definition>
+</com.ibm.rules.studio.model.decisionmodel:DecisionModel>

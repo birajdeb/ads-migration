@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.ibm.rules.studio.model.decisionservice:Operation xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:com.ibm.rules.studio.model.decisionservice="http://com.ibm.rules.studio/model/decisionservice.ecore" rulesetName="operation" targetRuleProjectName="Appeal for Postal Life Insurance">
+  <name>Appeal_for_Postal_Life_Insurance</name>
+  <uuid>0070bc4c-1627-4561-81da-1f4fd5eaa6f3</uuid>
+  <decisionModel href="../rules/decisionModel.dmo#6fc45a24-478e-4e7c-acaa-3c0fe218f293"/>
+  <targetRuleProject href="../../Appeal%20for%20Postal%20Life%20Insurance#38a72a58-5331-4cc6-b724-abf2b7af1ea7"/>
+</com.ibm.rules.studio.model.decisionservice:Operation>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.ibm.rules.studio.model.decisionservice:Operation xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:com.ibm.rules.studio.model.decisionservice="http://com.ibm.rules.studio/model/decisionservice.ecore" rulesetName="operation" targetRuleProjectName="Applicant Eligibility">
+  <name>Applicant_Eligibility</name>
+  <uuid>06f8c887-0ab6-40e0-aa0e-1db0c2e5287d</uuid>
+  <decisionModel href="../rules/decisionModel.dmo#2a56d0d6-6e29-4bc6-8edd-fc802a809ba0"/>
+  <targetRuleProject href="../../Applicant%20Eligibility#4087b99d-6413-4a10-9e25-abbaa513e96e"/>
+</com.ibm.rules.studio.model.decisionservice:Operation>
